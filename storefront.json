@@ -7581,6 +7581,47 @@
       "large_pak": false,
       "disabled": false,
       "experimental": false
+    },
+    {
+      "id": "xGfTkw6fqB",
+      "storefront_name": "Kyaraben",
+      "name": "Kyaraben",
+      "version": "v0.1.11",
+      "type": "TOOL",
+      "description": "Sync saves and ROMs with Kyaraben on your computer through Syncthing",
+      "author": "fnune",
+      "repo_url": "https://github.com/fnune/kyaraben",
+      "previous_repo_urls": null,
+      "release_filename": "Kyaraben.pak.zip",
+      "changelog": null,
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "tg5040",
+        "tg5050",
+        "h700"
+      ],
+      "categories": [
+        "ROM Management"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": true
     }
   ]
 }
