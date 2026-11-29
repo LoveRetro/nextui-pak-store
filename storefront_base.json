@@ -1280,6 +1280,14 @@
       "categories": [
         "Emulators"
       ]
+    },
+    {
+      "id": "v9R1rjc2RK",
+      "storefront_name": "Gamebuino Classic",
+      "repo_url": "https://github.com/wil-low/nextui-gbuc-pak",
+      "categories": [
+        "Emulators"
+      ]
     }
   ],
   "experimental_paks": [
