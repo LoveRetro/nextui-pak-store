@@ -1307,6 +1307,14 @@
       ]
     },
     {
+      "id": "97vcuVlHAI",
+      "storefront_name": "UIPod",
+      "repo_url": "https://github.com/famiclone/UIPod",
+      "categories": [
+        "Media"
+      ]
+    },
+    {
       "id": "d4lJeoaiAA",
       "storefront_name": "Dronage Zero",
       "repo_url": "https://github.com/boorch/dronage-zero-pak",
@@ -1317,15 +1325,6 @@
     }
   ],
   "experimental_paks": [
-    {
-      "id": "Z67hD2c222",
-      "storefront_name": "Netplay",
-      "repo_url": "https://github.com/mohammadsyuhada/nextui-netplay",
-      "categories": [
-        "System"
-      ],
-      "experimental": true
-    },
     {
       "id": "77QFF0uYRu",
       "storefront_name": "RPG Maker XP/VX/VX Ace (MKXPZ)",
@@ -1356,14 +1355,6 @@
       "repo_url": "https://github.com/travis-mcdevitt/goblin-link",
       "categories": [
         "Developer Tools"
-      ]
-    },
-    {
-      "id": "97vcuVlHAI",
-      "storefront_name": "UIPod",
-      "repo_url": "https://github.com/famiclone/UIPod",
-      "categories": [
-        "Media"
       ]
     },
     {
