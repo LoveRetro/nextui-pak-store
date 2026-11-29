@@ -7665,6 +7665,47 @@
       "large_pak": false,
       "disabled": false,
       "experimental": true
+    },
+    {
+      "id": "fWvQMEOqOT",
+      "storefront_name": "Pocket Tunnel",
+      "name": "Pocket Tunnel",
+      "version": "v0.1.0",
+      "type": "TOOL",
+      "description": "A VPN tunnel from this device to your home network, using the wireguard-go library",
+      "author": "fnune",
+      "repo_url": "https://github.com/fnune/pocket-tunnel",
+      "previous_repo_urls": null,
+      "release_filename": "Pocket.Tunnel.pak.zip",
+      "changelog": null,
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "tg5040",
+        "tg5050",
+        "h700"
+      ],
+      "categories": [
+        "System"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": true
     }
   ]
 }
