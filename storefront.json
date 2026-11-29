@@ -7347,6 +7347,72 @@
       "experimental": true
     },
     {
+      "id": "97vcuVlHAI",
+      "storefront_name": "UIPod",
+      "name": "UIPod",
+      "version": "v0.13.1",
+      "type": "TOOL",
+      "description": "An iPod-inspired offline, Navidrome \u0026 Jellyfin media player for the TrimUI Brick/Hammer with GPU UI and visualizations.",
+      "author": "famiclone",
+      "repo_url": "https://github.com/famiclone/UIPod",
+      "previous_repo_urls": null,
+      "release_filename": "UIPod.pak.zip",
+      "changelog": {
+        "v0.1.0": "- Native 1024x768 HiDPI pure-Rust UI (uipod-ui) with Geologica typography\n- English \u0026 Ukrainian localization\n- Navidrome / Subsonic music streaming, caching \u0026 offline downloads (/mnt/SDCARD/Media/Music/navidrome)\n- Jellyfin video (Movies, TV Shows) \u0026 audio streaming with automatic H.264/AAC transcoding and offline downloads (/mnt/SDCARD/Media/Videos/jellyfin)\n- Built-in AutoEQ headphone database \u0026 10-band parametric EQ\n- 100 Milkdrop GPU visualizers via projectM",
+        "v0.1.1": "- Added UIPod Classic Dark theme (#1E1B1C / #D6D8D5) in Settings -\u003e Display -\u003e Theme",
+        "v0.1.2": "- Monochrome album art now renders in 3 shades of the active theme palette with ordered Bayer dithering\n- Unified UIPod naming across Rust crates and C application modules",
+        "v0.1.3": "- Renamed packaged runtime directory and main executable inside UIPod.pak from trimpod to uipod (with automatic config path migration on launch)",
+        "v0.10.0": "- Upgraded Text Viewer into a 4-shade E-Book \u0026 Document Reader supporting .epub, .fb2 / .fb2.zip (UTF-8 \u0026 Windows-1251), DRM-free .mobi, .md, and .txt with Bayer-dithered covers \u0026 illustrations, interactive Footnote popup cards, and navigable Chapters (TOC)\n- Added switchable book typography (Geologica Sans \u003c-\u003e Noto Serif) in Reader Options (MENU / Hold A), SELECT Paginated \u003c-\u003e Scroll mode toggle at the exact reading spot, Hide UI top-bar toggle, permanent full-width bottom progress strip (% or READ / TOTAL pages), and background music controls\n- Bundled Pan-CJK + full Ukrainian Cyrillic vector fonts (NotoSansCJK-Regular.ttf and Noto Serif Regular/Bold/Italic/BoldItalic + NotoSerifCJK-Regular.ttf) for crisp Latin, Slavic/Ukrainian, Japanese, Chinese, and Korean rendering\n- Hardened .epub opening from Browse with VFS-to-host path resolution, UTF-8 entity \u0026 relative manifest normalization, DRM detection with non-blocking HUD error toasts, and 1:1 WebAssembly simulator parity",
+        "v0.10.1": "- Eliminated ~10-second freezes when opening .epub, .fb2 / .fb2.zip, and .mobi books via lazy single-chapter opening (\u003c150ms cold) and persistent SD-card binary book index caching (\u003c20ms warm re-open)\n- Eliminated ~10-second freezes when switching Font Size, Font Family (Geologica Sans \u003c-\u003e Noto Serif), or Paginated \u003c-\u003e Scroll mode (\u003c30ms) with lock-free O(1) glyph advance lookup tables and active-chapter pagination\n- Fixed background music cutouts and stutters while opening books, flipping chapters, decoding cover art, or resizing fonts by offloading archive/chapter indexing to a background OS worker thread with cooperative scheduler yields\n- Added a two-tier 8 MB LRU grayscale \u0026 4-shade dithered illustration cache so font resizes and mode switches never re-decode embedded JPEG/PNG images, synced across TrimUI Brick, Android, and the WebAssembly simulator",
+        "v0.10.2": "- Added DJ Mixer under Extras -\u003e Plugins with live Dual-Deck mixing, 4-beat discrete bar waveforms, seamless playlist handoff, crossfader Bass Swap, bipolar LPF/HPF DJ filter, RAM Cue/Stutter, 4/2/1/0.5 Beat Loops, Master Tempo/Vinyl Beat Sync, and Quick Track Loader\n- Added Y-button quick Audio Visualizer toggle on Now Playing (Y or B returns to Now Playing) and Invert Visualizer palette toggle in Settings -\u003e Appearance and Visualizer MENU options\n- Refined Cassette Deck visualizer with compact TDK-style flush slotted reel clamps, lowered head-shield housing, top-only corner screws, a distinct 8-segment peak zone on the stereo L/R LED meter, and stronger stereo VU/PPM meter calibration\n- Attenuated Tape Mode fast-forward / rewind motor whir volume (-8 dB) for smoother seeking and synced 1:1 v0.10.2 parity across TrimUI Brick, Android, and the WebAssembly simulator",
+        "v0.10.3": "- Upgraded Sound Racer with 3/4 perspective side-lane and scaled center car sprites (fixing the left-lane sprite cache collision), OutRun-style beat-synced roadside poles \u0026 geometric highway billboards, and spaced bass-triggered pseudo-3D road crests \u0026 dips\n- Improved DJ Mixer audio fidelity and seamless Rockbox \u003c-\u003e Dual-Deck handoff with zero-gap deck pre-buffering, Opus (.opus) deck decoding, anti-aliased downsampling, and high-precision WSOLA \u0026 Vinyl resampling\n- Synced 1:1 v0.10.3 Sound Racer and Dual-Deck DJ parity across TrimUI Brick, Android, and the WebAssembly simulator",
+        "v0.11.0": "- Added Minimize to Background daemon mode on TrimUI Brick / NextUI (MENU + START or Main Menu / Now Playing -\u003e Minimize to Background), keeping local, chiptune, Navidrome/Jellyfin, AutoEQ, and Smart DJ playback running while browsing NextUI and playing games\n- Added instant zero-interruption UI re-attach on re-launch, shared ALSA Playback mixing alongside emulator audio, and collision-free background media chords during gameplay (MENU + R2/L2 track skip, MENU + START play/pause, MENU + Up/Down independent music volume)\n- Added Quit UIPod on the Main Menu plus a 15-minute idle/paused background battery guard, hardware sleep/XRUN recovery, and clean display/governor handoff back to NextUI",
+        "v0.12.0": "- Unified pure-Rust UI \u0026 media library runtime across TrimUI Brick, Android, and WebAssembly with instant lock-free binary library indexing, Ukrainian/CJK on-screen keyboard input, and native rustls HTTPS networking (replacing legacy Rockbox C menus, SQLite, and OpenSSL)\n- Added live editable Playback Queue (Playlists -\u003e Queue and Now Playing -\u003e Queue) with Play Next, Add to Queue, Remove from Queue, Clear Upcoming, Clear Queue, and Save as Playlist, alongside streamlined .m3u8 Playlists\n- Streamlined Now Playing context menu (Queue, Add to Playlist, direct Effects shortcut, Shuffle, Repeat, Sleep Timer, plus conditional APU Channels / Endless Loop for .nsf and SoundFont for .mid)\n- Restructured Settings -\u003e Sound (Equalizer, Effects, Crossfade, ReplayGain, SoundFont, Headphone Warmth, Direct DAC, Balance, Menu Click) with searchable real AutoEQ headphone profiles saved to Browse Presets and classic fractional Speed steps (1.0x down to 1/16x)",
+        "v0.13.0": "- Replaced legacy Rockbox C kernel, audio threads, and DSP pipeline with a standalone preemptive OS-threaded pure-Rust audio \u0026 SDL2 host engine on TrimUI Brick (ALSA) and Android (AAudio/SDL2), delivering sub-50ms .nsf APU channel mute/solo response and hardware-split volume\n- Added 5 classic 4-shade tabletop \u0026 puzzle games under Extras -\u003e Plugins (Solitaire with Klondike Draw 1/3 \u0026 TriPeaks, Chess with 4-level AI \u0026 2P Pass \u0026 Play, Sudoku with 3x3 Quick-Dial \u0026 Pencil Marks, Nonograms with 24 pixel-art packs \u0026 generator, and 144-tile solvable Mahjong) with instant auto-save/resume\n- Added live Navidrome/Jellyfin buffering progress animation on Now Playing plus Remove Offline Copy management alongside offline downloads\n- Synced 1:1 v0.13.0 puzzle game \u0026 runtime parity in the WebAssembly simulator and isolated host vs. cross C compilers in tg5040 CI builds",
+        "v0.13.1": "- Unified visual chrome across all 17 native plugins with the standard UIPod system header, full main-app Geologica typography, and clean single-line status strips\n- Centered large crisp playfields in Sudoku, Chess, Solitaire, Nonograms, Mahjong, 2048, Snake, Brick Breaker, and Tetris, eliminating sidebars, outer frames, and micro-font clutter\n- Replaced all on-screen button hint footers with a localized Help (Controls \u0026 Rules) screen inside every plugin's START / MENU context menu\n- Unified Game Over, Victory, Pawn Promotion, Quick-Dial, and launch prompts around native UIPod floating HUD toast \u0026 confirmation popups, synced 1:1 across TrimUI Brick, Android, and the WebAssembly simulator",
+        "v0.2.0": "- Unified multi-source library merging local folders, Navidrome, and Jellyfin without duplicates, plus Navidrome Favourites playlist and Offline Mode\n- Non-blocking persistent Downloads queue with header DONE/TOTAL progress and 3-by-3 sliding-window playback queue prefetching\n- Updated 4-shade iPod Mini theme system (bg, fg, fg1, fg2) with 4-shade monochrome album art and live HEX Customize Theme editor\n- Added 6 selectable screen transitions (Slide, Cover, Fade, Pixels, Blinds, Off) in Settings -\u003e Display\n- Redesigned GPU-rendered QWERTY on-screen keyboard and fixed folder back-navigation stability",
+        "v0.3.0": "- Added native Rust (.uipod) plugin runtime \u0026 SDK under Extras -\u003e Plugins with 5 games (Sound Racer, Tetris, Snake, Brick Breaker, 2048), Stopwatch, LCD Plasma, and Text Viewer\n- Replaced Milkdrop with a native 4-shade Bayer-dithered OpenGL ES audio visualizer engine (8 presets synced to speaker \u0026 Bluetooth output latency)\n- Added low-latency iPod Click Wheel menu navigation sound with a Menu Click toggle in Settings -\u003e Sound\n- Added interactive in-app manual in Settings -\u003e About (opened via Text Viewer) and streamlined Sound, Extras, and Settings menus\n- Removed legacy unused code and C++ projectM dependencies, reducing package size and memory footprint",
+        "v0.4.0": "- Added Settings -\u003e Sound -\u003e Effects with Ableton Texture-style granular Speed time-stretching (1/16x–1.5x) and Walkman Tape Mode emulation (Wow \u0026 Flutter, Hiss, Crinkles, Saturation, HF Roll-Off, Pause spin-down/up, and FF/Rewind motor sound)\n- Added Cassette Deck (spinning spools + 28-segment LED meter) and centered Analog Stereo VU Meter 4-shade GPU visualizers, tightened audio/vsync latency sync, and updated visualizer controls (Left/Right to skip or hold to seek, L2/R2 to switch presets)\n- Added Music Quiz local library game under Extras -\u003e Plugins and upgraded Sound Racer with .nsf / chiptune support and drift-free highway sync\n- Promoted Browse to the first Main Menu entry with persistent last-opened folder memory and file management context menu (Delete, Rename, Copy, Move, and Info via Text Viewer)",
+        "v0.5.0": "- Added native Android (arm64-v8a) port for retro handhelds with low-latency AAudio/SDL2 audio, hardware MediaPlayer video layer, physical gamepad + Menu \u0026 volume rocker mapping, and background playback service\n- Added dynamic native-HiDPI multi-screen responsive layout (16:9, 16:10, 3:2, 4:3, 1:1, and portrait) with zero-readback GPU rendering, GPU-to-GPU transitions, and aspect-adaptive 4-shade visualizers\n- Extended native plugin SDK (v6) with responsive full-screen canvas support for Text Viewer, Stopwatch, and Music Quiz while keeping arcade board games aspect-preserved at native sharpness\n- Upgraded interactive WebAssembly studio with TrimUI Brick \u0026 Android installation guides and expanded built-in Y2K / Jungle demo library",
+        "v0.6.0": "- Added pure-Rust Last.fm Scrobbling 2.0 client (Settings -\u003e Accounts -\u003e Last.fm) with on-screen QR Code Sign-In, real-time Now Playing updates, and persistent offline scrobble queue\n- Expanded Settings -\u003e Sound -\u003e Effects into a full stereo DSP suite with Reverb, Ping-Pong Delay, Chorus, Flanger, master Enable Effects switch, Now Playing quick toggle, and header FX indicator\n- Added GPU-rendered 10-band Graphic Equalizer screen with Preamp + vertical band faders and instant X-button Bypass\n- Added Video Settings menu in the video player (Hold A / MENU) with Aspect Mode (Fit / Crop / Stretch), multi-track Audio Track switching, and external .srt Subtitles\n- Synced 1:1 firmware parity in the WebAssembly browser simulator and automated parallel GitHub Actions release builds for TrimUI Brick (.pak), Android (arm64 APK), and GitHub Pages",
+        "v0.7.0": "- Added Dual-Deck Smart DJ Crossfade engine (Settings -\u003e Sound -\u003e Crossfade \u0026 Auto-DJ) with Classic, DJ Vinyl, and pitch-preserving WSOLA DJ Master Tempo modes, center-phrase Bass Swap, Filter Wash fallback, Album Gapless protection, Quick Cut on Next (R1), and live Now Playing telemetry pill\n- Added pure-Rust .nsf/.nsfe NES/Famicom chiptune engine (2A03 + VRC6 + MMC5) with Music/SFX subtrack browser, live Now Playing APU channel telemetry, interactive Hold A -\u003e Channels mute/solo mixer, Endless Loop toggle, and native tick-rate DJ tempo sync\n- Added pure-Rust .gsf/.minigsf GBA Sound Format and .mid/.midi/.kar/.rmi MIDI synthesis with built-in Mobile_0100_base.sf2 and custom .sf2 SoundFont selection (Settings -\u003e Library -\u003e SoundFont Folders \u0026 Hold A -\u003e SoundFont)\n- Added Pulsar Vanguard cosmic music-synced shooter under Extras -\u003e Plugins with 1/4 Beat Pulse, 1/1 Wave Cannon, 1/8 Focus Vulcan auto-fire, and on-beat Perfect Phase EMP dash\n- Eliminated audio dropouts when turning the TrimUI Brick display off/on and synced full 1:1 DJ Crossfade, chiptune/MIDI, and plugin parity in the WebAssembly simulator",
+        "v0.8.0": "- Added pure-Rust ListenBrainz scrobbling client (Settings -\u003e Accounts -\u003e ListenBrainz) with User Token validation, custom Server URL support for self-hosted Maloja/Koito instances, live Now Playing status, and local/chiptune/streaming scrobbling\n- Added independent persistent offline scrobble queue (listenbrainz_queue.tsv) with batched import uploads, exponential retry backoff, and automatic malformed-record isolation so Last.fm and ListenBrainz scrobble concurrently without blocking each other\n- Updated Settings -\u003e Accounts with live right-aligned connection status summaries (@username, Signed in, Invalid token, Off) for both Last.fm and ListenBrainz, plus full English/Ukrainian localization and 1:1 WebAssembly simulator parity",
+        "v0.8.1": "- Replaced the legacy blocking \"Nothing to resume\" modal with a non-blocking floating HUD toast that keeps the active menu cursor intact\n- Unified Volume and toast HUD overlays in uipod-ui with shared backdrop/border styling, smooth top-slide entrance/exit curves, and jitter-free timer coexistence across Firmware and WebAssembly",
+        "v0.8.2": "- Fixed Video Settings context menu (Hold A / MENU) input freeze and flicker-free GPU overlay transition during active video playback, with reliable pause/resume and clean Hold-button release handling\n- Hardened hardware video player (tplayerslave / ffprobe / ffmpeg) child process lifecycle with PR_SET_PDEATHSIG, FD_CLOEXEC, and orphan cleanup so background video processes never outlive UIPod\n- Synced 1:1 Video Settings (Aspect Fit, Audio Track, Subtitles) and EN/UA localization parity in the WebAssembly simulator, and hardened deploy-brick.sh process termination \u0026 auto-repackaging",
+        "v0.9.0": "- Added Unified Stacked HUD overlay system with choreographed floating cards for Volume, multi-line Toasts, live Progress bars, and non-destructive Confirmation dialogs across Firmware, Android, and WebAssembly\n- Migrated all remaining video HUD, .srt subtitle, Hold lock, and message screens to crisp vector Geologica typography and pruned ~42 MB of legacy bitmap fonts from TrimUI Brick .pak and Android .apk packages\n- Hardened ListenBrainz authentication and endpoint handling with automatic token sanitization (stripping quotes, whitespace, and scheme prefixes) and canonical API URL normalization\n- Synced 1:1 Stacked HUD confirmation, progress, and toast behavior in the WebAssembly simulator",
+        "v0.9.1": "- Fixed mid-track forward skips, clipped track endings, stuck 0:00 crossfade countdowns, and ~500ms track-switch audio dropouts with lock-safe ring commits, full EOF tail draining, latency-accurate Dual-Deck playhead \u0026 midpoint handoff, and sub-20ms anti-click track splicing\n- Added Direct DAC (hw:0,0) hardware ALSA output and 3.5mm Low-Shelf (Subtle / Warm / Deep) wired headphone bass compensation in Settings -\u003e Sound\n- Added Beat Stack music-synced Stack Attack × Lumines rhythm-puzzle game under Extras -\u003e Plugins and unified background BPM/beat-grid track intelligence across DJ Crossfade, Sound Racer, Pulsar Vanguard, and Beat Stack\n- Added Noto Sans JP CJK vector font fallback for Japanese, Chinese, and Korean metadata and synced 1:1 v0.9.1 parity in the WebAssembly simulator",
+        "v0.9.2": "- Fixed mid-track forward skips, clipped track endings, stuck 0:00 crossfade countdowns, and ~500ms track-switch audio dropouts with lock-safe ring commits, full EOF tail draining, latency-accurate Dual-Deck playhead \u0026 midpoint handoff, and sub-20ms anti-click track splicing\n- Added Direct DAC (hw:0,0) hardware ALSA output and 3.5mm Low-Shelf (Subtle / Warm / Deep) wired headphone bass compensation in Settings -\u003e Sound\n- Added Beat Stack music-synced Stack Attack × Lumines rhythm-puzzle game under Extras -\u003e Plugins and unified background BPM/beat-grid track intelligence across DJ Crossfade, Sound Racer, Pulsar Vanguard, and Beat Stack\n- Added Noto Sans JP CJK vector font fallback for Japanese, Chinese, and Korean metadata, synced 1:1 v0.9.2 parity in the WebAssembly simulator, and fixed wasm-pack release packaging"
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": [
+        "screenshots/trimpod-amber-main-menu.jpg"
+      ],
+      "platforms": [
+        "tg5040"
+      ],
+      "categories": [
+        "Media"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
+    },
+    {
       "id": "d4lJeoaiAA",
       "storefront_name": "Dronage Zero",
       "name": "Dronage Zero",
@@ -7393,52 +7459,6 @@
     }
   ],
   "experimental_paks": [
-    {
-      "id": "Z67hD2c222",
-      "storefront_name": "Netplay",
-      "name": "Netplay",
-      "version": "v1.3.4",
-      "type": "TOOL",
-      "description": "Enable/disable netplay for multiplayer gaming over WiFi.",
-      "author": "mohammadsyuhada",
-      "repo_url": "https://github.com/mohammadsyuhada/nextui-netplay",
-      "previous_repo_urls": null,
-      "release_filename": "Netplay.pak.zip",
-      "changelog": {
-        "v1.3.0": "Add NextUI v6.7.7 support",
-        "v1.3.1": "Add NextUI v6.8.0 support",
-        "v1.3.2": "Add NextUI v6.9.0 support",
-        "v1.3.3": "Add NextUI v6.9.3 support",
-        "v1.3.4": "Add NextUI v6.11.2 support"
-      },
-      "previous_names": null,
-      "scripts": {
-        "post_install": {
-          "path": "",
-          "args": null
-        },
-        "post_update": {
-          "path": "",
-          "args": null
-        },
-        "post_uninstall": {
-          "path": "",
-          "args": null
-        }
-      },
-      "update_ignore": null,
-      "screenshots": null,
-      "platforms": [
-        "tg5040",
-        "tg5050"
-      ],
-      "categories": [
-        "System"
-      ],
-      "large_pak": false,
-      "disabled": false,
-      "experimental": false
-    },
     {
       "id": "77QFF0uYRu",
       "storefront_name": "RPG Maker XP/VX/VX Ace (MKXPZ)",
@@ -7640,72 +7660,6 @@
       ],
       "categories": [
         "Developer Tools"
-      ],
-      "large_pak": false,
-      "disabled": false,
-      "experimental": false
-    },
-    {
-      "id": "97vcuVlHAI",
-      "storefront_name": "UIPod",
-      "name": "UIPod",
-      "version": "v0.13.1",
-      "type": "TOOL",
-      "description": "An iPod-inspired offline, Navidrome \u0026 Jellyfin media player for the TrimUI Brick/Hammer with GPU UI and visualizations.",
-      "author": "famiclone",
-      "repo_url": "https://github.com/famiclone/UIPod",
-      "previous_repo_urls": null,
-      "release_filename": "UIPod.pak.zip",
-      "changelog": {
-        "v0.1.0": "- Native 1024x768 HiDPI pure-Rust UI (uipod-ui) with Geologica typography\n- English \u0026 Ukrainian localization\n- Navidrome / Subsonic music streaming, caching \u0026 offline downloads (/mnt/SDCARD/Media/Music/navidrome)\n- Jellyfin video (Movies, TV Shows) \u0026 audio streaming with automatic H.264/AAC transcoding and offline downloads (/mnt/SDCARD/Media/Videos/jellyfin)\n- Built-in AutoEQ headphone database \u0026 10-band parametric EQ\n- 100 Milkdrop GPU visualizers via projectM",
-        "v0.1.1": "- Added UIPod Classic Dark theme (#1E1B1C / #D6D8D5) in Settings -\u003e Display -\u003e Theme",
-        "v0.1.2": "- Monochrome album art now renders in 3 shades of the active theme palette with ordered Bayer dithering\n- Unified UIPod naming across Rust crates and C application modules",
-        "v0.1.3": "- Renamed packaged runtime directory and main executable inside UIPod.pak from trimpod to uipod (with automatic config path migration on launch)",
-        "v0.10.0": "- Upgraded Text Viewer into a 4-shade E-Book \u0026 Document Reader supporting .epub, .fb2 / .fb2.zip (UTF-8 \u0026 Windows-1251), DRM-free .mobi, .md, and .txt with Bayer-dithered covers \u0026 illustrations, interactive Footnote popup cards, and navigable Chapters (TOC)\n- Added switchable book typography (Geologica Sans \u003c-\u003e Noto Serif) in Reader Options (MENU / Hold A), SELECT Paginated \u003c-\u003e Scroll mode toggle at the exact reading spot, Hide UI top-bar toggle, permanent full-width bottom progress strip (% or READ / TOTAL pages), and background music controls\n- Bundled Pan-CJK + full Ukrainian Cyrillic vector fonts (NotoSansCJK-Regular.ttf and Noto Serif Regular/Bold/Italic/BoldItalic + NotoSerifCJK-Regular.ttf) for crisp Latin, Slavic/Ukrainian, Japanese, Chinese, and Korean rendering\n- Hardened .epub opening from Browse with VFS-to-host path resolution, UTF-8 entity \u0026 relative manifest normalization, DRM detection with non-blocking HUD error toasts, and 1:1 WebAssembly simulator parity",
-        "v0.10.1": "- Eliminated ~10-second freezes when opening .epub, .fb2 / .fb2.zip, and .mobi books via lazy single-chapter opening (\u003c150ms cold) and persistent SD-card binary book index caching (\u003c20ms warm re-open)\n- Eliminated ~10-second freezes when switching Font Size, Font Family (Geologica Sans \u003c-\u003e Noto Serif), or Paginated \u003c-\u003e Scroll mode (\u003c30ms) with lock-free O(1) glyph advance lookup tables and active-chapter pagination\n- Fixed background music cutouts and stutters while opening books, flipping chapters, decoding cover art, or resizing fonts by offloading archive/chapter indexing to a background OS worker thread with cooperative scheduler yields\n- Added a two-tier 8 MB LRU grayscale \u0026 4-shade dithered illustration cache so font resizes and mode switches never re-decode embedded JPEG/PNG images, synced across TrimUI Brick, Android, and the WebAssembly simulator",
-        "v0.10.2": "- Added DJ Mixer under Extras -\u003e Plugins with live Dual-Deck mixing, 4-beat discrete bar waveforms, seamless playlist handoff, crossfader Bass Swap, bipolar LPF/HPF DJ filter, RAM Cue/Stutter, 4/2/1/0.5 Beat Loops, Master Tempo/Vinyl Beat Sync, and Quick Track Loader\n- Added Y-button quick Audio Visualizer toggle on Now Playing (Y or B returns to Now Playing) and Invert Visualizer palette toggle in Settings -\u003e Appearance and Visualizer MENU options\n- Refined Cassette Deck visualizer with compact TDK-style flush slotted reel clamps, lowered head-shield housing, top-only corner screws, a distinct 8-segment peak zone on the stereo L/R LED meter, and stronger stereo VU/PPM meter calibration\n- Attenuated Tape Mode fast-forward / rewind motor whir volume (-8 dB) for smoother seeking and synced 1:1 v0.10.2 parity across TrimUI Brick, Android, and the WebAssembly simulator",
-        "v0.10.3": "- Upgraded Sound Racer with 3/4 perspective side-lane and scaled center car sprites (fixing the left-lane sprite cache collision), OutRun-style beat-synced roadside poles \u0026 geometric highway billboards, and spaced bass-triggered pseudo-3D road crests \u0026 dips\n- Improved DJ Mixer audio fidelity and seamless Rockbox \u003c-\u003e Dual-Deck handoff with zero-gap deck pre-buffering, Opus (.opus) deck decoding, anti-aliased downsampling, and high-precision WSOLA \u0026 Vinyl resampling\n- Synced 1:1 v0.10.3 Sound Racer and Dual-Deck DJ parity across TrimUI Brick, Android, and the WebAssembly simulator",
-        "v0.11.0": "- Added Minimize to Background daemon mode on TrimUI Brick / NextUI (MENU + START or Main Menu / Now Playing -\u003e Minimize to Background), keeping local, chiptune, Navidrome/Jellyfin, AutoEQ, and Smart DJ playback running while browsing NextUI and playing games\n- Added instant zero-interruption UI re-attach on re-launch, shared ALSA Playback mixing alongside emulator audio, and collision-free background media chords during gameplay (MENU + R2/L2 track skip, MENU + START play/pause, MENU + Up/Down independent music volume)\n- Added Quit UIPod on the Main Menu plus a 15-minute idle/paused background battery guard, hardware sleep/XRUN recovery, and clean display/governor handoff back to NextUI",
-        "v0.12.0": "- Unified pure-Rust UI \u0026 media library runtime across TrimUI Brick, Android, and WebAssembly with instant lock-free binary library indexing, Ukrainian/CJK on-screen keyboard input, and native rustls HTTPS networking (replacing legacy Rockbox C menus, SQLite, and OpenSSL)\n- Added live editable Playback Queue (Playlists -\u003e Queue and Now Playing -\u003e Queue) with Play Next, Add to Queue, Remove from Queue, Clear Upcoming, Clear Queue, and Save as Playlist, alongside streamlined .m3u8 Playlists\n- Streamlined Now Playing context menu (Queue, Add to Playlist, direct Effects shortcut, Shuffle, Repeat, Sleep Timer, plus conditional APU Channels / Endless Loop for .nsf and SoundFont for .mid)\n- Restructured Settings -\u003e Sound (Equalizer, Effects, Crossfade, ReplayGain, SoundFont, Headphone Warmth, Direct DAC, Balance, Menu Click) with searchable real AutoEQ headphone profiles saved to Browse Presets and classic fractional Speed steps (1.0x down to 1/16x)",
-        "v0.13.0": "- Replaced legacy Rockbox C kernel, audio threads, and DSP pipeline with a standalone preemptive OS-threaded pure-Rust audio \u0026 SDL2 host engine on TrimUI Brick (ALSA) and Android (AAudio/SDL2), delivering sub-50ms .nsf APU channel mute/solo response and hardware-split volume\n- Added 5 classic 4-shade tabletop \u0026 puzzle games under Extras -\u003e Plugins (Solitaire with Klondike Draw 1/3 \u0026 TriPeaks, Chess with 4-level AI \u0026 2P Pass \u0026 Play, Sudoku with 3x3 Quick-Dial \u0026 Pencil Marks, Nonograms with 24 pixel-art packs \u0026 generator, and 144-tile solvable Mahjong) with instant auto-save/resume\n- Added live Navidrome/Jellyfin buffering progress animation on Now Playing plus Remove Offline Copy management alongside offline downloads\n- Synced 1:1 v0.13.0 puzzle game \u0026 runtime parity in the WebAssembly simulator and isolated host vs. cross C compilers in tg5040 CI builds",
-        "v0.13.1": "- Unified visual chrome across all 17 native plugins with the standard UIPod system header, full main-app Geologica typography, and clean single-line status strips\n- Centered large crisp playfields in Sudoku, Chess, Solitaire, Nonograms, Mahjong, 2048, Snake, Brick Breaker, and Tetris, eliminating sidebars, outer frames, and micro-font clutter\n- Replaced all on-screen button hint footers with a localized Help (Controls \u0026 Rules) screen inside every plugin's START / MENU context menu\n- Unified Game Over, Victory, Pawn Promotion, Quick-Dial, and launch prompts around native UIPod floating HUD toast \u0026 confirmation popups, synced 1:1 across TrimUI Brick, Android, and the WebAssembly simulator",
-        "v0.2.0": "- Unified multi-source library merging local folders, Navidrome, and Jellyfin without duplicates, plus Navidrome Favourites playlist and Offline Mode\n- Non-blocking persistent Downloads queue with header DONE/TOTAL progress and 3-by-3 sliding-window playback queue prefetching\n- Updated 4-shade iPod Mini theme system (bg, fg, fg1, fg2) with 4-shade monochrome album art and live HEX Customize Theme editor\n- Added 6 selectable screen transitions (Slide, Cover, Fade, Pixels, Blinds, Off) in Settings -\u003e Display\n- Redesigned GPU-rendered QWERTY on-screen keyboard and fixed folder back-navigation stability",
-        "v0.3.0": "- Added native Rust (.uipod) plugin runtime \u0026 SDK under Extras -\u003e Plugins with 5 games (Sound Racer, Tetris, Snake, Brick Breaker, 2048), Stopwatch, LCD Plasma, and Text Viewer\n- Replaced Milkdrop with a native 4-shade Bayer-dithered OpenGL ES audio visualizer engine (8 presets synced to speaker \u0026 Bluetooth output latency)\n- Added low-latency iPod Click Wheel menu navigation sound with a Menu Click toggle in Settings -\u003e Sound\n- Added interactive in-app manual in Settings -\u003e About (opened via Text Viewer) and streamlined Sound, Extras, and Settings menus\n- Removed legacy unused code and C++ projectM dependencies, reducing package size and memory footprint",
-        "v0.4.0": "- Added Settings -\u003e Sound -\u003e Effects with Ableton Texture-style granular Speed time-stretching (1/16x–1.5x) and Walkman Tape Mode emulation (Wow \u0026 Flutter, Hiss, Crinkles, Saturation, HF Roll-Off, Pause spin-down/up, and FF/Rewind motor sound)\n- Added Cassette Deck (spinning spools + 28-segment LED meter) and centered Analog Stereo VU Meter 4-shade GPU visualizers, tightened audio/vsync latency sync, and updated visualizer controls (Left/Right to skip or hold to seek, L2/R2 to switch presets)\n- Added Music Quiz local library game under Extras -\u003e Plugins and upgraded Sound Racer with .nsf / chiptune support and drift-free highway sync\n- Promoted Browse to the first Main Menu entry with persistent last-opened folder memory and file management context menu (Delete, Rename, Copy, Move, and Info via Text Viewer)",
-        "v0.5.0": "- Added native Android (arm64-v8a) port for retro handhelds with low-latency AAudio/SDL2 audio, hardware MediaPlayer video layer, physical gamepad + Menu \u0026 volume rocker mapping, and background playback service\n- Added dynamic native-HiDPI multi-screen responsive layout (16:9, 16:10, 3:2, 4:3, 1:1, and portrait) with zero-readback GPU rendering, GPU-to-GPU transitions, and aspect-adaptive 4-shade visualizers\n- Extended native plugin SDK (v6) with responsive full-screen canvas support for Text Viewer, Stopwatch, and Music Quiz while keeping arcade board games aspect-preserved at native sharpness\n- Upgraded interactive WebAssembly studio with TrimUI Brick \u0026 Android installation guides and expanded built-in Y2K / Jungle demo library",
-        "v0.6.0": "- Added pure-Rust Last.fm Scrobbling 2.0 client (Settings -\u003e Accounts -\u003e Last.fm) with on-screen QR Code Sign-In, real-time Now Playing updates, and persistent offline scrobble queue\n- Expanded Settings -\u003e Sound -\u003e Effects into a full stereo DSP suite with Reverb, Ping-Pong Delay, Chorus, Flanger, master Enable Effects switch, Now Playing quick toggle, and header FX indicator\n- Added GPU-rendered 10-band Graphic Equalizer screen with Preamp + vertical band faders and instant X-button Bypass\n- Added Video Settings menu in the video player (Hold A / MENU) with Aspect Mode (Fit / Crop / Stretch), multi-track Audio Track switching, and external .srt Subtitles\n- Synced 1:1 firmware parity in the WebAssembly browser simulator and automated parallel GitHub Actions release builds for TrimUI Brick (.pak), Android (arm64 APK), and GitHub Pages",
-        "v0.7.0": "- Added Dual-Deck Smart DJ Crossfade engine (Settings -\u003e Sound -\u003e Crossfade \u0026 Auto-DJ) with Classic, DJ Vinyl, and pitch-preserving WSOLA DJ Master Tempo modes, center-phrase Bass Swap, Filter Wash fallback, Album Gapless protection, Quick Cut on Next (R1), and live Now Playing telemetry pill\n- Added pure-Rust .nsf/.nsfe NES/Famicom chiptune engine (2A03 + VRC6 + MMC5) with Music/SFX subtrack browser, live Now Playing APU channel telemetry, interactive Hold A -\u003e Channels mute/solo mixer, Endless Loop toggle, and native tick-rate DJ tempo sync\n- Added pure-Rust .gsf/.minigsf GBA Sound Format and .mid/.midi/.kar/.rmi MIDI synthesis with built-in Mobile_0100_base.sf2 and custom .sf2 SoundFont selection (Settings -\u003e Library -\u003e SoundFont Folders \u0026 Hold A -\u003e SoundFont)\n- Added Pulsar Vanguard cosmic music-synced shooter under Extras -\u003e Plugins with 1/4 Beat Pulse, 1/1 Wave Cannon, 1/8 Focus Vulcan auto-fire, and on-beat Perfect Phase EMP dash\n- Eliminated audio dropouts when turning the TrimUI Brick display off/on and synced full 1:1 DJ Crossfade, chiptune/MIDI, and plugin parity in the WebAssembly simulator",
-        "v0.8.0": "- Added pure-Rust ListenBrainz scrobbling client (Settings -\u003e Accounts -\u003e ListenBrainz) with User Token validation, custom Server URL support for self-hosted Maloja/Koito instances, live Now Playing status, and local/chiptune/streaming scrobbling\n- Added independent persistent offline scrobble queue (listenbrainz_queue.tsv) with batched import uploads, exponential retry backoff, and automatic malformed-record isolation so Last.fm and ListenBrainz scrobble concurrently without blocking each other\n- Updated Settings -\u003e Accounts with live right-aligned connection status summaries (@username, Signed in, Invalid token, Off) for both Last.fm and ListenBrainz, plus full English/Ukrainian localization and 1:1 WebAssembly simulator parity",
-        "v0.8.1": "- Replaced the legacy blocking \"Nothing to resume\" modal with a non-blocking floating HUD toast that keeps the active menu cursor intact\n- Unified Volume and toast HUD overlays in uipod-ui with shared backdrop/border styling, smooth top-slide entrance/exit curves, and jitter-free timer coexistence across Firmware and WebAssembly",
-        "v0.8.2": "- Fixed Video Settings context menu (Hold A / MENU) input freeze and flicker-free GPU overlay transition during active video playback, with reliable pause/resume and clean Hold-button release handling\n- Hardened hardware video player (tplayerslave / ffprobe / ffmpeg) child process lifecycle with PR_SET_PDEATHSIG, FD_CLOEXEC, and orphan cleanup so background video processes never outlive UIPod\n- Synced 1:1 Video Settings (Aspect Fit, Audio Track, Subtitles) and EN/UA localization parity in the WebAssembly simulator, and hardened deploy-brick.sh process termination \u0026 auto-repackaging",
-        "v0.9.0": "- Added Unified Stacked HUD overlay system with choreographed floating cards for Volume, multi-line Toasts, live Progress bars, and non-destructive Confirmation dialogs across Firmware, Android, and WebAssembly\n- Migrated all remaining video HUD, .srt subtitle, Hold lock, and message screens to crisp vector Geologica typography and pruned ~42 MB of legacy bitmap fonts from TrimUI Brick .pak and Android .apk packages\n- Hardened ListenBrainz authentication and endpoint handling with automatic token sanitization (stripping quotes, whitespace, and scheme prefixes) and canonical API URL normalization\n- Synced 1:1 Stacked HUD confirmation, progress, and toast behavior in the WebAssembly simulator",
-        "v0.9.1": "- Fixed mid-track forward skips, clipped track endings, stuck 0:00 crossfade countdowns, and ~500ms track-switch audio dropouts with lock-safe ring commits, full EOF tail draining, latency-accurate Dual-Deck playhead \u0026 midpoint handoff, and sub-20ms anti-click track splicing\n- Added Direct DAC (hw:0,0) hardware ALSA output and 3.5mm Low-Shelf (Subtle / Warm / Deep) wired headphone bass compensation in Settings -\u003e Sound\n- Added Beat Stack music-synced Stack Attack × Lumines rhythm-puzzle game under Extras -\u003e Plugins and unified background BPM/beat-grid track intelligence across DJ Crossfade, Sound Racer, Pulsar Vanguard, and Beat Stack\n- Added Noto Sans JP CJK vector font fallback for Japanese, Chinese, and Korean metadata and synced 1:1 v0.9.1 parity in the WebAssembly simulator",
-        "v0.9.2": "- Fixed mid-track forward skips, clipped track endings, stuck 0:00 crossfade countdowns, and ~500ms track-switch audio dropouts with lock-safe ring commits, full EOF tail draining, latency-accurate Dual-Deck playhead \u0026 midpoint handoff, and sub-20ms anti-click track splicing\n- Added Direct DAC (hw:0,0) hardware ALSA output and 3.5mm Low-Shelf (Subtle / Warm / Deep) wired headphone bass compensation in Settings -\u003e Sound\n- Added Beat Stack music-synced Stack Attack × Lumines rhythm-puzzle game under Extras -\u003e Plugins and unified background BPM/beat-grid track intelligence across DJ Crossfade, Sound Racer, Pulsar Vanguard, and Beat Stack\n- Added Noto Sans JP CJK vector font fallback for Japanese, Chinese, and Korean metadata, synced 1:1 v0.9.2 parity in the WebAssembly simulator, and fixed wasm-pack release packaging"
-      },
-      "previous_names": null,
-      "scripts": {
-        "post_install": {
-          "path": "",
-          "args": null
-        },
-        "post_update": {
-          "path": "",
-          "args": null
-        },
-        "post_uninstall": {
-          "path": "",
-          "args": null
-        }
-      },
-      "update_ignore": null,
-      "screenshots": [
-        "screenshots/trimpod-amber-main-menu.jpg"
-      ],
-      "platforms": [
-        "tg5040"
-      ],
-      "categories": [
-        "Media"
       ],
       "large_pak": false,
       "disabled": false,
