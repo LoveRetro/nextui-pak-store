@@ -7304,6 +7304,47 @@
       "large_pak": false,
       "disabled": false,
       "experimental": false
+    },
+    {
+      "id": "T2jefMDoZR",
+      "storefront_name": "Pocket Controller",
+      "name": "Pocket Controller",
+      "version": "v0.3.0",
+      "type": "TOOL",
+      "description": "Use this handheld as a wired controller on a computer",
+      "author": "fnune",
+      "repo_url": "https://github.com/fnune/pocket-controller",
+      "previous_repo_urls": null,
+      "release_filename": "Pocket.Controller.pak.zip",
+      "changelog": null,
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "tg5040",
+        "tg5050",
+        "h700"
+      ],
+      "categories": [
+        "Miscellaneous Tools"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": true
     }
   ],
   "experimental_paks": [
