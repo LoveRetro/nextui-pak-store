@@ -7261,6 +7261,49 @@
       "large_pak": false,
       "disabled": false,
       "experimental": false
+    },
+    {
+      "id": "FtXYuPyztu",
+      "storefront_name": "Doom Woof! V16.0.0",
+      "name": "DOOM",
+      "version": "v1.0.0",
+      "type": "EMU",
+      "description": "Woof! 16.0.0 Boom/MBF/ID24-compatible Doom source port for NextUI with 4:3 software rendering, portrait panel rotation, dual-stick controls, .doom mod launchers, and Power-button quicksave/auto-resume.",
+      "author": "Overflask",
+      "repo_url": "https://github.com/Overflask/woof-nextui",
+      "previous_repo_urls": null,
+      "release_filename": "DOOM.pak.zip",
+      "changelog": null,
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "h700",
+        "tg5040",
+        "tg4040",
+        "tg5050"
+      ],
+      "categories": [
+        "Ports",
+        "Emulators"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
     }
   ],
   "experimental_paks": [
