@@ -7345,6 +7345,51 @@
       "large_pak": false,
       "disabled": false,
       "experimental": true
+    },
+    {
+      "id": "d4lJeoaiAA",
+      "storefront_name": "Dronage Zero",
+      "name": "Dronage Zero",
+      "version": "v3.5.1",
+      "type": "TOOL",
+      "description": "PRO TIP: R1+Select is HELP. Dronage Zero is an ambient drone workstation with 4 oscillators, a mod matrix with 8 LFOs and rich effects such as a granular delay and a shimmer reverb. It is the \"eye-friendly\" version of Dronage Terminal, and the two share one project format: a project saved in either opens in the other. Projects, recordings, themes and user scales are kept in the DronageZero folder at the root of the SD card.",
+      "author": "boorch (Bruce Menace/Cometary Trails)",
+      "repo_url": "https://github.com/boorch/dronage-zero-pak",
+      "previous_repo_urls": null,
+      "release_filename": "Dronage.Zero.pak.zip",
+      "changelog": null,
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": [
+        ".github/screenshots/1-splash.png",
+        ".github/screenshots/2-osc.png",
+        ".github/screenshots/3-mod.png",
+        ".github/screenshots/4-viz.png"
+      ],
+      "platforms": [
+        "tg5040"
+      ],
+      "categories": [
+        "Miscellaneous Tools",
+        "Media"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
     }
   ],
   "experimental_paks": [
