@@ -1305,6 +1305,15 @@
       "categories": [
         "Miscellaneous Tools"
       ]
+    },
+    {
+      "id": "d4lJeoaiAA",
+      "storefront_name": "Dronage Zero",
+      "repo_url": "https://github.com/boorch/dronage-zero-pak",
+      "categories": [
+        "Miscellaneous Tools",
+        "Media"
+      ]
     }
   ],
   "experimental_paks": [
