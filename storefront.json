@@ -7088,7 +7088,7 @@
       "id": "zy5udH7Q6w",
       "storefront_name": "Twill Studio",
       "name": "Twill Studio",
-      "version": "v0.8.1",
+      "version": "v0.9.0",
       "type": "TOOL",
       "description": "A piano-roll groovebox: write songs note by note with the d-pad on eight tracks, with twenty-four synth engines and a sampler, then arrange, mix and render them to WAV or stems. Songs and samples are kept in TwillStudio/ on the SD card, outside the pak.",
       "author": "Liminal Kid",
@@ -7344,7 +7344,7 @@
       ],
       "large_pak": false,
       "disabled": false,
-      "experimental": true
+      "experimental": false
     },
     {
       "id": "97vcuVlHAI",
