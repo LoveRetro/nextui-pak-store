@@ -1322,6 +1322,14 @@
         "Miscellaneous Tools",
         "Media"
       ]
+    },
+    {
+      "id": "MowvdY58JQ",
+      "storefront_name": "Yabadabadoo-NextUI",
+      "repo_url": "https://github.com/elderica/yabadabadoo-nextui",
+      "categories": [
+        "Emulators"
+      ]
     }
   ],
   "experimental_paks": [
