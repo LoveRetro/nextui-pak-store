@@ -4648,7 +4648,7 @@
       "id": "RaNc4Mb8wK",
       "storefront_name": "EUCLIDTRACK",
       "name": "EUCLIDTRACK",
-      "version": "v2.2.2",
+      "version": "v2.4.0",
       "type": "TOOL",
       "description": "An experimental synth workstation for generating melodies and rhythms through euclidean sequencing and modulation. Four tracks, each with its own synth voice, euclidean sequencer and effect chain, drawing from a deep collection of engines spanning virtual analog, FM, physical models, sample romplers, wavetables and drum machines. Sixty four scenes, four modulators per track, twelve performance macros, generous saturation with many drive algorithms, a hybrid morphing delay/reverb with resonator and shimmer stages, a master bus live looper, and realtime WAV recording. USER MANUAL: https://euclidtrack.neocities.org",
       "author": "boorch (Bruce Menace/Cometary Trails)",
@@ -6688,7 +6688,7 @@
       "id": "JnlLfPNC5r",
       "storefront_name": "ThorTracker",
       "name": "ThorTracker",
-      "version": "v1.3.0",
+      "version": "v1.3.2",
       "type": "TOOL",
       "description": "Controller-first chiptune tracker for NextUI. Write patterns, shape instruments and export music for classic consoles and computers.",
       "author": "esko997",
@@ -6732,9 +6732,9 @@
       "id": "5J5dEkJakZ",
       "storefront_name": "Tuner",
       "name": "Tuner",
-      "version": "v1.7.0",
+      "version": "v1.8.0",
       "type": "TOOL",
-      "description": "Free TV channels for the TrimUI Brick and Smart Pro: Pluto TV, Samsung TV Plus and iptv-org channels plus your own M3U playlists and Xtream accounts, a TV guide, favourites, search, subtitles and hardware video decoding, drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
+      "description": "Free TV channels for the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700): Pluto TV, Samsung TV Plus and iptv-org channels plus your own M3U playlists and Xtream accounts, a TV guide, favourites, search, subtitles and hardware video decoding, drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
       "author": "evolver79",
       "repo_url": "https://github.com/evolver79/nextui-tuner-pak",
       "previous_repo_urls": null,
@@ -6751,7 +6751,8 @@
         "v1.6.0": "Subtitles: LEFT/RIGHT while watching opens a picker for audio and subtitles, remembered per channel. Subtitles from HLS streams (Pluto TV has them on many channels), closed captions and DVB subtitles. Sound and picture stay in step through ad breaks and Wi-Fi hiccups, and switching audio track no longer jumps. Standard-definition channels in their right shape with hardware decoding. New motion: lists slide, the next row peeks out, the channel info slides up from the bottom and the tuning card rises in. Settings \u003e Your playlists to leave your own playlists out. Channels with AC-3 audio in separate files now play.",
         "v1.6.1": "Lists move a little smoother: the next channel peeks out fading at the bottom, the one before peeks out under the header once you've scrolled, logos fade with them, and a channel name too long for its row scrolls when it's focused.",
         "v1.6.2": "Long channel lists: past channel 4096 the list was empty, and scrolling over a playing channel works the CPU less, so lists move smoothly. Logos appear on the rows just past the screen.",
-        "v1.7.0": "Pause live TV: START while watching pauses, and START again plays on from there, behind live (up to five to ten minutes); the channel info says how far behind. The Guide looks up to 12 hours ahead with LEFT/RIGHT, and X there shows only your favourites. Settings \u003e Back up to SD card and Restore keep your favourites, hidden channels, history and settings in one file you can take to a new card. The Search keyboard is QWERTY."
+        "v1.7.0": "Pause live TV: START while watching pauses, and START again plays on from there, behind live (up to five to ten minutes); the channel info says how far behind. The Guide looks up to 12 hours ahead with LEFT/RIGHT, and X there shows only your favourites. Settings \u003e Back up to SD card and Restore keep your favourites, hidden channels, history and settings in one file you can take to a new card. The Search keyboard is QWERTY.",
+        "v1.8.0": "Runs on Anbernic H700 handhelds too (RG35XX, RG40XX, RG34XX and RG CubeXX), laid out for 640×480, 720×480 and 720×720 screens. One binary serves both tg5040 and h700, with OpenSSL, SDL2_image and SDL2_ttf built in and Wi-Fi read directly from Linux. Tested on the TrimUI Brick and the Anbernic RG35XX H."
       },
       "previous_names": null,
       "scripts": {
@@ -6781,7 +6782,8 @@
         ".github/resources/screenshots/picker.png"
       ],
       "platforms": [
-        "tg5040"
+        "tg5040",
+        "h700"
       ],
       "categories": [
         "Media"
@@ -6931,9 +6933,9 @@
       "id": "QqMGqha64B",
       "storefront_name": "Kino – Video Player for SD Card and Jellyfin",
       "name": "Kino",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "type": "TOOL",
-      "description": "Video player for the TrimUI Brick and Smart Pro: films and series from the SD card (it starts in Videos) or a Jellyfin server at home, with hardware decoding for H.264 and HEVC, resume, subtitles, picture filters and a cover grid. Drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
+      "description": "Video player for the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700): films and series from the SD card (it starts in Videos) or a Jellyfin server at home, with hardware decoding for H.264 and HEVC, resume, subtitles, picture filters and a cover grid. Drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
       "author": "evolver79",
       "repo_url": "https://github.com/evolver79/nextui-kino-pak",
       "previous_repo_urls": null,
@@ -6945,7 +6947,8 @@
         "v0.9.1": "Jellyfin with no Wi-Fi: the Jellyfin row is greyed out and says NO WI-FI, with how to turn it on, instead of opening and failing. It comes back on by itself the moment the Wi-Fi is back and has an address.",
         "v1.0.0": "Kino 1.0: Up next plays the next episode after a short countdown, from the SD card or Jellyfin (A now, B not now; off in Options). Skip intro, recap and credits on Jellyfin episodes with X, where the server has marked them. A new Audio tab picks the sound track, and Prefer and Then choose the sound language the same way as subtitles, also when Jellyfin converts the film.",
         "v1.1.0": "Runs on the TrimUI Smart Pro too, laid out for its wide screen, and 16:9 films fill it. Paused subtitles move above the controls at once. The Lights setting is gone: Kino leaves the LEDs to NextUI. Jellyfin films log the Wi-Fi (node, channel, signal, resends) for reports. Tested on the Brick and the Smart Pro.",
-        "v1.2.0": "Kino moves the Dot way: lists and the cover grid slide, the next and previous rows peek out fading, and long titles scroll when focused. The controls are a band that slides up from the bottom edge. Starting, buffering and reconnecting show as a card in the middle, and filter, aspect and sort changes as a notice. ▲ while playing opens a picker for the sound track and subtitles. Menus run at 60 frames a second. On the Smart Pro the picture on the info card fills its width."
+        "v1.2.0": "Kino moves the Dot way: lists and the cover grid slide, the next and previous rows peek out fading, and long titles scroll when focused. The controls are a band that slides up from the bottom edge. Starting, buffering and reconnecting show as a card in the middle, and filter, aspect and sort changes as a notice. ▲ while playing opens a picker for the sound track and subtitles. Menus run at 60 frames a second. On the Smart Pro the picture on the info card fills its width.",
+        "v1.3.0": "Runs on Anbernic H700 handhelds too (RG35XX, RG40XX, RG34XX and RG CubeXX), laid out for 640×480, 720×480 and 720×720 screens. One binary serves both tg5040 and h700, with SDL2_ttf built in and Wi-Fi read directly from Linux. Retro CRT scanlines match the panel's physical resolution (no moiré on 480p), and scaled UI and covers use linear filtering. Tested on the TrimUI Brick and the Anbernic RG35XX H."
       },
       "previous_names": null,
       "scripts": {
@@ -6973,7 +6976,8 @@
         "docs/screens/help-first-start.png"
       ],
       "platforms": [
-        "tg5040"
+        "tg5040",
+        "h700"
       ],
       "categories": [
         "Media"
@@ -7088,7 +7092,7 @@
       "id": "zy5udH7Q6w",
       "storefront_name": "Twill Studio",
       "name": "Twill Studio",
-      "version": "v0.9.2",
+      "version": "v0.9.4",
       "type": "TOOL",
       "description": "A piano-roll groovebox: write songs note by note with the d-pad on eight tracks, with twenty-four synth engines and a sampler, then arrange, mix and render them to WAV or stems. Songs and samples are kept in TwillStudio/ on the SD card, outside the pak.",
       "author": "Liminal Kid",
