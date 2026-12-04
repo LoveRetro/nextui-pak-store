@@ -6517,7 +6517,7 @@
       "id": "hqGpFnp1Bo",
       "storefront_name": "Netplay",
       "name": "Netplay",
-      "version": "v1.3.0",
+      "version": "v1.3.1",
       "type": "TOOL",
       "description": "Multiplayer for two to four handhelds: shared-screen, linked-console and DS local wireless play over LAN, and two-player internet play (beta).",
       "author": "bmpriest",
@@ -6528,7 +6528,8 @@
         "v1.0.0": "First official release. Play together on NextUI or Spruce devices. Check github for previous version notes.",
         "v1.1.0": "Added initial usb cable support. Best support for TrimUI Bricks. Also added explicit Game Gear Link support via GearSystem.",
         "v1.2.0": "Internet play (beta): host a room, share its number and passkey. Rollback (experimental) for less input lag in shared-screen games. Input delay follows the Wi-Fi during play.",
-        "v1.3.0": "Three and four players on LAN and ad hoc, with spectators. New link systems: Neo Geo Pocket, WonderSwan and Gamate; gpSP Plus for GBA; Nintendo 64 on 64-bit spruce devices. Onion/RedOnion app for the Miyoo Mini Plus and Mini Flip. A system no core can share plays offline instead of out of step."
+        "v1.3.0": "Three and four players on LAN and ad hoc, with spectators. New link systems: Neo Geo Pocket, WonderSwan and Gamate; gpSP Plus for GBA; Nintendo 64 on 64-bit spruce devices. Onion/RedOnion app for the Miyoo Mini Plus and Mini Flip. A system no core can share plays offline instead of out of step.",
+        "v1.3.1": "Fixes: every platform on the same mGBA build; the paired cores (Gamate, mGBA, WonderSwan, Neo Geo Pocket resync) load a state into both consoles or neither."
       },
       "previous_names": null,
       "scripts": {
@@ -7231,7 +7232,7 @@
       "id": "v9R1rjc2RK",
       "storefront_name": "Gamebuino Classic",
       "name": "GBUC",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "type": "EMU",
       "description": "Gamebuino Classic (ATmega328P, Nokia 5110 84x48) libretro core: plays .hex game images at full speed with mono audio. No SD-card emulation in v1.",
       "author": "Andrii Ivushkin",
@@ -7239,7 +7240,8 @@
       "previous_repo_urls": null,
       "release_filename": "GBUC.pakz",
       "changelog": {
-        "v1.0.0": "Initial release"
+        "v1.0.0": "Initial release",
+        "v1.0.1": "Added binaries for tg5050, my355, h700 (untested)"
       },
       "previous_names": null,
       "scripts": {
@@ -7259,7 +7261,10 @@
       "update_ignore": null,
       "screenshots": [],
       "platforms": [
-        "tg5040"
+        "tg5040",
+        "tg5050",
+        "my355",
+        "h700"
       ],
       "categories": [
         "Emulators"
