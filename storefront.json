@@ -6276,7 +6276,7 @@
       "id": "lmwlIooQTW",
       "storefront_name": "ChooChooTracker",
       "name": "ChooChooTracker",
-      "version": "v1.0.26-alpha",
+      "version": "v1.0.27-beta",
       "type": "TOOL",
       "description": "A portable music tracker combining classic sound chips, modern synth engines and samples.",
       "author": "ChooChooTracker contributors",
@@ -6289,7 +6289,8 @@
         "v1.0.23-alpha": "Add Layer instruments, Stereo Width, master EQ, technical EQ presets, animated backgrounds, a Chain minimap, Sintered gate mode and 64 MIDI CC mappings. Improve audio performance, Android background playback, and NextUI controls, suspend and battery reporting.",
         "v1.0.24-alpha": "Add MIDI note recording and browser audition, on-the-fly Simplified editing, track audio cross-modulation and vocoder, Fatty and DigiSophie engines, Echoverb and sequencer FX. Improve handheld remapping and calibration, exports, modulation cleanup and packaging; add experimental universal macOS builds.",
         "v1.0.25-alpha": "Add Launchpad Mini MK3 navigation, Link Audio with receive and stereo compensation, MIDI CC recording, curved modulation transitions, NTH loop conditions and bounded undo/redo. Improve track-banked allocation, retained picker destinations, AY Trance Gates and handheld behavior; fix Layer/Tilt clicks and cursor visibility.",
-        "v1.0.26-alpha": "Add spatial insert effects with track sidechain ducking, browser WAV audition and an experimental SNDStation package. Improve NextUI H700 support, USB audio capture, multiple gamepads, tap tempo and Simplified Song creation; fix Classic pattern allocation and controller navigation."
+        "v1.0.26-alpha": "Add spatial insert effects with track sidechain ducking, browser WAV audition and an experimental SNDStation package. Improve NextUI H700 support, USB audio capture, multiple gamepads, tap tempo and Simplified Song creation; fix Classic pattern allocation and controller navigation.",
+        "v1.0.27-beta": "Add native CLAP instruments, effects and presets, Fatclipper, Transient and Amp inserts, and experimental PS4 and Haiku/RenkuOS ports. Improve MIDI note length and legato, Classic chain navigation and insert controls."
       },
       "previous_names": null,
       "scripts": {
@@ -6516,9 +6517,9 @@
       "id": "hqGpFnp1Bo",
       "storefront_name": "Netplay",
       "name": "Netplay",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "type": "TOOL",
-      "description": "Two-player shared-screen, linked-console and DS local wireless multiplayer over LAN, and over the internet (beta).",
+      "description": "Multiplayer for two to four handhelds: shared-screen, linked-console and DS local wireless play over LAN, and two-player internet play (beta).",
       "author": "bmpriest",
       "repo_url": "https://github.com/bmpriest/retro-netplay",
       "previous_repo_urls": null,
@@ -6526,7 +6527,8 @@
       "changelog": {
         "v1.0.0": "First official release. Play together on NextUI or Spruce devices. Check github for previous version notes.",
         "v1.1.0": "Added initial usb cable support. Best support for TrimUI Bricks. Also added explicit Game Gear Link support via GearSystem.",
-        "v1.2.0": "Internet play (beta): host a room, share its number and passkey. Rollback (experimental) for less input lag in shared-screen games. Input delay follows the Wi-Fi during play."
+        "v1.2.0": "Internet play (beta): host a room, share its number and passkey. Rollback (experimental) for less input lag in shared-screen games. Input delay follows the Wi-Fi during play.",
+        "v1.3.0": "Three and four players on LAN and ad hoc, with spectators. New link systems: Neo Geo Pocket, WonderSwan and Gamate; gpSP Plus for GBA; Nintendo 64 on 64-bit spruce devices. Onion/RedOnion app for the Miyoo Mini Plus and Mini Flip. A system no core can share plays offline instead of out of step."
       },
       "previous_names": null,
       "scripts": {
@@ -7320,7 +7322,11 @@
       "repo_url": "https://github.com/fnune/pocket-controller",
       "previous_repo_urls": null,
       "release_filename": "Pocket.Controller.pak.zip",
-      "changelog": null,
+      "changelog": {
+        "v0.1.0": "First release. Pocket Controller turns a handheld into a wired USB controller for a computer, with nothing to install on the computer. Only the TrimUI Brick on NextUI has been tested.\n\n- Xbox-style and Generic USB modes, and Automatic, which picks Xbox-style when the computer has the driver\n- MENU shortcuts: turbo per button, the D-pad as either analog stick, and a tap for Guide\n- A live drawing of the handheld that shows pressed buttons, turbo and the stick the D-pad drives\n- Settings for the face button layout, rumble, the screen while playing and the mode, and a debug view\n- Packages for NextUI (`Pocket.Controller.pak.zip`) and the stock TrimUI firmware (`PocketController-trimui-stock.zip`)",
+        "v0.2.0": "- A Shoulder buttons setting that swaps L1 and R1 with L2 and R2, which puts LT and RT on the outer back buttons of the Brick",
+        "v0.3.0": "- A D-pad setting, the same choice MENU and up, left or right makes while playing: the D-pad, the left analog stick or the right analog stick\n- Debug opens with Y from anywhere in settings"
+      },
       "previous_names": null,
       "scripts": {
         "post_install": {
@@ -7682,7 +7688,19 @@
       "repo_url": "https://github.com/fnune/kyaraben",
       "previous_repo_urls": null,
       "release_filename": "Kyaraben.pak.zip",
-      "changelog": null,
+      "changelog": {
+        "v0.1.1": "### Features\n\n- Use kyaraben.org as primary relay and documentation URL\n# Changelog\n\n## 0.1.0\n\nInitial release.\n\n### Features\n\n- **System and emulator management**: select systems from Atari 2600 through PS3 and Switch, with automatic emulator installation as self-contained AppImages\n- **Collection directory**: unified folder structure for ROMs, saves, states, and BIOS files\n- **BIOS verification**: provisions panel shows required files, hash verification, and placement instructions\n- **Configuration management**: Kyaraben manages specific emulator config keys and shows diffs before applying changes\n- **Desktop integration**: creates desktop entries and integrates with ES-DE frontend\n\n### Sync\n\n- **Syncthing-based sync**: automatic Syncthing setup with systemd service management\n- **Device pairing**: 6-digit relay-based pairing codes for easy device connection\n- **Multi-device support**: sync between desktop, Steam Deck, and headless servers\n- **NextUI guest integration**: sync with NextUI handhelds\n\n### Platforms\n\n- Linux x86_64 (AppImage)\n- Steam Deck (works in Game Mode)\n- Headless server (CLI-only for sync hub use case)\n- ARM64 experimental\n\n### CLI\n\n- `kyaraben status` - show current state\n- `kyaraben apply` - apply configuration changes\n- `kyaraben sync` - manage sync and device pairing\n- `kyaraben doctor` - check BIOS and firmware status",
+        "v0.1.10": "### Bug fixes\n\n- *(cli)* Set up sync during apply so syncthing is never left deleted",
+        "v0.1.11": "### Features\n\n- *(nextui)* Build one Kyaraben.pak for the NextUI Pak Store\n\n### Bug fixes\n\n- *(retroarch)* Give RetroArch's SDL current controller mappings\n- *(nextui)* Sync ROMs into the folders NextUI creates\n- *(nextui)* Run Syncthing on Kyaraben's ports\n\n### Refactor\n\n- *(retroarch)* Trim comments in the SDL mappings code",
+        "v0.1.2": "### Features\n\n- *(versions)* Add Forgejo support for version checking\n- *(ui)* Link to release notes in update banner\n\n### Bug fixes\n\n- *(ui)* Fix update download getting stuck on redirects\n- *(updater)* Fix self-update relaunch and text file busy error",
+        "v0.1.3": "### Features\n\n- *(versions)* Update emulator versions\n- *(apply)* Continue on transient download failures\n\n### Bug fixes\n\n- *(ui)* Update documentation URLs to kyaraben.org\n- *(versions)* Preserve TOML definition order for upgrade/downgrade detection\n- *(duckstation)* Write config to both XDG locations\n- *(diff)* Clarify config change display with labels and consistent direction\n- *(e2e)* Handle duckstation writing to both XDG locations",
+        "v0.1.4": "This release contains a round of emulator upgrades and a Syncthing minor-version bump,\nall tested on my Steam Deck. It also suppresses Eden's recurring \"check for updates?\"\nprompt on every launch.\n\n| Package | Version Change |\n|---------|----------------|\n| azahar | 2125.0-alpha5 → 2125.1.2 |\n| dolphin | 2512 → 2603a |\n| duckstation | v0.1-10861 → v0.1-11108 |\n| eden | v0.2.0-rc1 → v0.2.0 |\n| esde | 3.4.0 → v3.4.1 |\n| pcsx2 | v2.7.168 → v2.7.356 |\n| ppsspp | v1.20.1 → v1.20.4 |\n| syncthing | v2.0.15 → v2.1.0 |\n| vita3k | 3935 → 4017 |\n| xemu | 0.8.134 → v0.8.135 |\n| xenia-edge | 2beb0bf → a71dc5c |\n\n### Features\n\n- *(versions)* Bump emulators and syncthing to latest versions\n- *(eden)* Suppress update check prompt\n\n### Bug fixes\n\n- *(sync)* Stop relay polling when pairing is cancelled\n\n### Refactor\n\n- *(versions)* Replace hardcoded version assertions with structural invariants",
+        "v0.1.5": "### Features\n\n- *(sync)* Add per-device ROM deletion protection\n- *(sync)* Surface per-device ROM deletion protection and add CLI\n- *(savestate)* Split resume into autosave and autoload\n- *(nextui)* Add ROM deletion protection to the integration\n- *(versions)* Bump emulators and syncthing to latest versions\n\n### Bug fixes\n\n- *(justfile)* Insert blank line between releases in CHANGELOG\n- *(shaders)* Disable the CRT shadow mask\n- *(sync)* Apply versioning to saves and states folders\n- *(sync)* Make UI stop resilient and surface failures\n- *(ui)* Rename ROM deletion setting and shorten its help\n- *(ui)* Show sync toggles in their real off state\n- *(nextui)* Add versioning and the metadata folder to the device",
+        "v0.1.6": "### Bug fixes\n\n- *(update)* Make `kyaraben update` find and install the release binary",
+        "v0.1.7": "### Bug fixes\n\n- *(update)* Only offer genuinely newer versions\n- *(fbneo)* Point each system at its own BIOS directory",
+        "v0.1.8": "### Features\n\n- *(versions)* Bump emulators and syncthing to latest versions\n\n### Bug fixes\n\n- *(launcher)* Stop installs from deleting the running binary\n- *(versions)* Update melonDS DS to v1.4.0 and drop v1.3.1",
+        "v0.1.9": "### Features\n\n- *(eden)* Load updates and DLC from roms/switch/updates\n\n### Bug fixes\n\n- *(sync)* Stop the running syncthing before setting it up again\n- *(sync)* Share new folders with already-paired devices on setup"
+      },
       "previous_names": null,
       "scripts": {
         "post_install": {
@@ -7723,7 +7741,9 @@
       "repo_url": "https://github.com/fnune/pocket-tunnel",
       "previous_repo_urls": null,
       "release_filename": "Pocket.Tunnel.pak.zip",
-      "changelog": null,
+      "changelog": {
+        "v0.1.0": "### Features\n\n- Add Pocket Tunnel, a NextUI pak for a VPN tunnel with wireguard-go\n\n### Bug fixes\n\n- *(menu)* Let messages close, and show when the device is offline"
+      },
       "previous_names": null,
       "scripts": {
         "post_install": {
