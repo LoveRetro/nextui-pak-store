@@ -5713,7 +5713,7 @@
       "id": "O3Bxrde19z",
       "storefront_name": "Pokémon Manager",
       "name": "Pokemon Manager",
-      "version": "v0.2.58",
+      "version": "v0.2.59",
       "type": "TOOL",
       "description": "PKHeX-powered save manager: move Pokémon between games, perform trade evolutions, and inject Mystery Gifts, Mystery Events and e-Reader cards.",
       "author": "ProClifo",
@@ -5721,11 +5721,11 @@
       "previous_repo_urls": null,
       "release_filename": "PokemonManager.pak.zip",
       "changelog": {
-        "v0.2.54": "No more black flash between screens. settings.txt now lists every setting, including beta_updates=false.",
         "v0.2.55": "Screens switch instantly, like NextUI's own menus. The first save opens faster.",
         "v0.2.56": "Reads RetroArch's compressed saves. Each save is checked after writing; if it didn't save correctly, the backup is put back. Shorter decoration message.",
         "v0.2.57": "Pokémon saves that can't be read are noted in the log, to help find out why a save is missing.",
-        "v0.2.58": "Gold/Silver/Crystal PC: the box arrows are inside the box name's frame, pointing out."
+        "v0.2.58": "Gold/Silver/Crystal PC: the box arrows are inside the box name's frame, pointing out.",
+        "v0.2.59": "Pokémon holding Mail can't be transferred (it could damage a Pokémon in Gen 3 saves). Damaged Pokémon are never written over. Pokémon go to the box last open, and the message says which. Older backups and logs are kept longer."
       },
       "previous_names": null,
       "scripts": {
@@ -6691,7 +6691,7 @@
       "id": "JnlLfPNC5r",
       "storefront_name": "ThorTracker",
       "name": "ThorTracker",
-      "version": "v1.3.2",
+      "version": "v1.3.3",
       "type": "TOOL",
       "description": "Controller-first chiptune tracker for NextUI. Write patterns, shape instruments and export music for classic consoles and computers.",
       "author": "esko997",
@@ -6936,7 +6936,7 @@
       "id": "QqMGqha64B",
       "storefront_name": "Kino – Video Player for SD Card and Jellyfin",
       "name": "Kino",
-      "version": "v1.3.0",
+      "version": "v1.3.1",
       "type": "TOOL",
       "description": "Video player for the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700): films and series from the SD card (it starts in Videos) or a Jellyfin server at home, with hardware decoding for H.264 and HEVC, resume, subtitles, picture filters and a cover grid. Drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
       "author": "evolver79",
@@ -6951,7 +6951,8 @@
         "v1.0.0": "Kino 1.0: Up next plays the next episode after a short countdown, from the SD card or Jellyfin (A now, B not now; off in Options). Skip intro, recap and credits on Jellyfin episodes with X, where the server has marked them. A new Audio tab picks the sound track, and Prefer and Then choose the sound language the same way as subtitles, also when Jellyfin converts the film.",
         "v1.1.0": "Runs on the TrimUI Smart Pro too, laid out for its wide screen, and 16:9 films fill it. Paused subtitles move above the controls at once. The Lights setting is gone: Kino leaves the LEDs to NextUI. Jellyfin films log the Wi-Fi (node, channel, signal, resends) for reports. Tested on the Brick and the Smart Pro.",
         "v1.2.0": "Kino moves the Dot way: lists and the cover grid slide, the next and previous rows peek out fading, and long titles scroll when focused. The controls are a band that slides up from the bottom edge. Starting, buffering and reconnecting show as a card in the middle, and filter, aspect and sort changes as a notice. ▲ while playing opens a picker for the sound track and subtitles. Menus run at 60 frames a second. On the Smart Pro the picture on the info card fills its width.",
-        "v1.3.0": "Runs on Anbernic H700 handhelds too (RG35XX, RG40XX, RG34XX and RG CubeXX), laid out for 640×480, 720×480 and 720×720 screens. One binary serves both tg5040 and h700, with SDL2_ttf built in and Wi-Fi read directly from Linux. Retro CRT scanlines match the panel's physical resolution (no moiré on 480p), and scaled UI and covers use linear filtering. Tested on the TrimUI Brick and the Anbernic RG35XX H."
+        "v1.3.0": "Runs on Anbernic H700 handhelds too (RG35XX, RG40XX, RG34XX and RG CubeXX), laid out for 640×480, 720×480 and 720×720 screens. One binary serves both tg5040 and h700, with SDL2_ttf built in and Wi-Fi read directly from Linux. Retro CRT scanlines match the panel's physical resolution (no moiré on 480p), and scaled UI and covers use linear filtering. Tested on the TrimUI Brick and the Anbernic RG35XX H.",
+        "v1.3.1": "Jellyfin when it can't be found: if no server answers on the network, Kino asks for its address instead (▲▼ change a digit, ◀▶ move) and remembers it once you're logged in. X on the Jellyfin row adds or changes the server any time. A name or an https:// address can go in Kino/jellyfin.txt (server=…). Kino tries the saved server before searching, and the search reaches more networks."
       },
       "previous_names": null,
       "scripts": {
@@ -7365,7 +7366,7 @@
       "id": "97vcuVlHAI",
       "storefront_name": "UIPod",
       "name": "UIPod",
-      "version": "v0.13.3",
+      "version": "v0.13.4",
       "type": "TOOL",
       "description": "An iPod-inspired offline, Navidrome \u0026 Jellyfin media player for the TrimUI Brick/Hammer with GPU UI and visualizations.",
       "author": "famiclone",
@@ -7387,6 +7388,7 @@
         "v0.13.1": "- Unified visual chrome across all 17 native plugins with the standard UIPod system header, full main-app Geologica typography, and clean single-line status strips\n- Centered large crisp playfields in Sudoku, Chess, Solitaire, Nonograms, Mahjong, 2048, Snake, Brick Breaker, and Tetris, eliminating sidebars, outer frames, and micro-font clutter\n- Replaced all on-screen button hint footers with a localized Help (Controls \u0026 Rules) screen inside every plugin's START / MENU context menu\n- Unified Game Over, Victory, Pawn Promotion, Quick-Dial, and launch prompts around native UIPod floating HUD toast \u0026 confirmation popups, synced 1:1 across TrimUI Brick, Android, and the WebAssembly simulator",
         "v0.13.2": "- Fixed POWER screen-sleep / wake freeze inside plugins on TrimUI Brick by unifying the 2-phase display wake handshake, parking OpenGL rendering while the panel is dark, and clamping post-wake frame deltas\n- Added immediate crash-safe atomic state auto-save (board state, bookmarks, undo history, and sub-second timers) plus idempotent context-menu pause whenever POWER or START / MENU is pressed inside plugins\n- Eliminated volume spikes and clicks when minimizing to background (MENU + START) or re-attaching UI between Direct DAC (hw:0,0) and shared dmix audio output",
         "v0.13.3": "- Fixed pause buzz/hum, spontaneous unpausing when enabling Tape Mode while paused, and slow/distorted audio when disabling Tape Mode during playback or spin-down, plus added quiet internal ALSA codec idle parking on TrimUI Brick\n- Added beat-synced DVD Bounce 4-shade UIPod logo visualizer (11 presets total) with corner shockwaves and Hold A Now Playing context menu access inside visualizers\n- Upgraded Chess pieces and Solitaire card suit pips with crisp 4x supersampled dual-polarity 4-shade SVG sprites adapting live across all 38 themes\n- Unified all plugin Help screens around the Markdown Text Viewer with inline hardware button keycap badges, synced 1:1 across TrimUI Brick, Android, and the WebAssembly simulator",
+        "v0.13.4": "- Fixed external USB-C DAC and inline headset Play/Pause buttons spontaneously unpausing ~1 second after pressing Pause, adding rising-edge media transport key handling, auto-repeat suppression, 250ms cross-source deduplication, and discrete Play / Pause support across foreground UI, plugins, and background mode\n- Restored full-scale 0 dBFS output loudness on external USB-C DACs by initializing ALSA UAC hardware playback mixers to 0 dB unity, bypassing internal speaker background trim and 3.5mm shelf attenuation on USB audio routes, and packing exact S32_LE / S24_3LE / S24_LE / S16_LE samples\n- Hardened real-time playback telemetry synchronization across concurrent audio worker updates",
         "v0.2.0": "- Unified multi-source library merging local folders, Navidrome, and Jellyfin without duplicates, plus Navidrome Favourites playlist and Offline Mode\n- Non-blocking persistent Downloads queue with header DONE/TOTAL progress and 3-by-3 sliding-window playback queue prefetching\n- Updated 4-shade iPod Mini theme system (bg, fg, fg1, fg2) with 4-shade monochrome album art and live HEX Customize Theme editor\n- Added 6 selectable screen transitions (Slide, Cover, Fade, Pixels, Blinds, Off) in Settings -\u003e Display\n- Redesigned GPU-rendered QWERTY on-screen keyboard and fixed folder back-navigation stability",
         "v0.3.0": "- Added native Rust (.uipod) plugin runtime \u0026 SDK under Extras -\u003e Plugins with 5 games (Sound Racer, Tetris, Snake, Brick Breaker, 2048), Stopwatch, LCD Plasma, and Text Viewer\n- Replaced Milkdrop with a native 4-shade Bayer-dithered OpenGL ES audio visualizer engine (8 presets synced to speaker \u0026 Bluetooth output latency)\n- Added low-latency iPod Click Wheel menu navigation sound with a Menu Click toggle in Settings -\u003e Sound\n- Added interactive in-app manual in Settings -\u003e About (opened via Text Viewer) and streamlined Sound, Extras, and Settings menus\n- Removed legacy unused code and C++ projectM dependencies, reducing package size and memory footprint",
         "v0.4.0": "- Added Settings -\u003e Sound -\u003e Effects with Ableton Texture-style granular Speed time-stretching (1/16x–1.5x) and Walkman Tape Mode emulation (Wow \u0026 Flutter, Hiss, Crinkles, Saturation, HF Roll-Off, Pause spin-down/up, and FF/Rewind motor sound)\n- Added Cassette Deck (spinning spools + 28-segment LED meter) and centered Analog Stereo VU Meter 4-shade GPU visualizers, tightened audio/vsync latency sync, and updated visualizer controls (Left/Right to skip or hold to seek, L2/R2 to switch presets)\n- Added Music Quiz local library game under Extras -\u003e Plugins and upgraded Sound Racer with .nsf / chiptune support and drift-free highway sync\n- Promoted Browse to the first Main Menu entry with persistent last-opened folder memory and file management context menu (Delete, Rename, Copy, Move, and Info via Text Viewer)",
