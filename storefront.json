@@ -5713,7 +5713,7 @@
       "id": "O3Bxrde19z",
       "storefront_name": "Pokémon Manager",
       "name": "Pokemon Manager",
-      "version": "v0.2.59",
+      "version": "v0.2.60",
       "type": "TOOL",
       "description": "PKHeX-powered save manager: move Pokémon between games, perform trade evolutions, and inject Mystery Gifts, Mystery Events and e-Reader cards.",
       "author": "ProClifo",
@@ -5721,11 +5721,11 @@
       "previous_repo_urls": null,
       "release_filename": "PokemonManager.pak.zip",
       "changelog": {
-        "v0.2.55": "Screens switch instantly, like NextUI's own menus. The first save opens faster.",
         "v0.2.56": "Reads RetroArch's compressed saves. Each save is checked after writing; if it didn't save correctly, the backup is put back. Shorter decoration message.",
         "v0.2.57": "Pokémon saves that can't be read are noted in the log, to help find out why a save is missing.",
         "v0.2.58": "Gold/Silver/Crystal PC: the box arrows are inside the box name's frame, pointing out.",
-        "v0.2.59": "Pokémon holding Mail can't be transferred (it could damage a Pokémon in Gen 3 saves). Damaged Pokémon are never written over. Pokémon go to the box last open, and the message says which. Older backups and logs are kept longer."
+        "v0.2.59": "Pokémon holding Mail can't be transferred (it could damage a Pokémon in Gen 3 saves). Damaged Pokémon are never written over. Pokémon go to the box last open, and the message says which. Older backups and logs are kept longer.",
+        "v0.2.60": "Pokémon sent to a game saved in a Pokémon Center join its party, keeping HP and status as a trade does. Gen 3 Mail goes along into the party. The PC opens on the box last open."
       },
       "previous_names": null,
       "scripts": {
