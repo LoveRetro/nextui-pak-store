@@ -7564,6 +7564,51 @@
       "large_pak": false,
       "disabled": false,
       "experimental": false
+    },
+    {
+      "id": "MowvdY58JQ",
+      "storefront_name": "Yabadabadoo-NextUI",
+      "name": "SATURN",
+      "version": "v0.4.0.2",
+      "type": "EMU",
+      "description": "Sega Saturn: the Yabadabadoo libretro core with its AArch64 SH-2 recompiler. Needs a Saturn BIOS in Bios/SATURN and games in \"Roms/Sega Saturn (SATURN)\".",
+      "author": "elderica",
+      "repo_url": "https://github.com/elderica/yabadabadoo-nextui",
+      "previous_repo_urls": null,
+      "release_filename": "SATURN.pak.zip",
+      "changelog": {
+        "v0.3.0.1": "Yabadabadoo 0.3 with the AArch64 SH-2 recompiler and save states that resume after a power off.",
+        "v0.4.0.1": "Yabadabadoo 0.4 (the speed update), and a fix for MAC.L/MAC.W in branch delay slots.",
+        "v0.4.0.2": "Fixes a crash in games that use the SH-2 cache as RAM, such as NiGHTS into Dreams when a dream starts."
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "tg5040",
+        "tg5050",
+        "h700"
+      ],
+      "categories": [
+        "Emulators"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
     }
   ],
   "experimental_paks": [
