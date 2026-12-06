@@ -1331,6 +1331,17 @@
         "ROM Management",
         "Miscellaneous Tools"
       ]
+    },
+    {
+      "id": "3M833NSJYu",
+      "storefront_name": "Slotlike",
+      "repo_url": "https://github.com/Pobega/nextui-slotlike-pak",
+      "categories": [
+        "ROM Management",
+        "System",
+        "Media",
+        "Customization"
+      ]
     }
   ],
   "experimental_paks": [
