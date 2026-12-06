@@ -1322,6 +1322,15 @@
         "Miscellaneous Tools",
         "Media"
       ]
+    },
+    {
+      "id": "I8vj6UfspH",
+      "storefront_name": "CheevoScraper",
+      "repo_url": "https://github.com/Pobega/nextui-cheevoscraper-pak",
+      "categories": [
+        "ROM Management",
+        "Miscellaneous Tools"
+      ]
     }
   ],
   "experimental_paks": [
