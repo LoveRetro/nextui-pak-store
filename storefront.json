@@ -5302,7 +5302,7 @@
       "id": "sBzfoJrKA6",
       "storefront_name": "MeshClient",
       "name": "MeshClient",
-      "version": "v2.78.1",
+      "version": "v2.79.0",
       "type": "TOOL",
       "description": "A Meshtastic client for your handheld: read and send messages, browse the mesh, and edit your radio's settings over Bluetooth LE or USB.",
       "author": "mcereal",
@@ -5310,11 +5310,11 @@
       "previous_repo_urls": null,
       "release_filename": "MeshClient.pak.zip",
       "changelog": {
-        "v2.75.1": "Ship the Miyoo an icon Onion will draw; Refuse a download built for another machine.",
         "v2.76.0": "Speak version 3 of the companion protocol; Speak Tern's companion protocol as a third conversation; Scope message ids to the node, and apply a gap's news live; An expired place's lock binds nobody; Keep a locked place locked against other senders.",
         "v2.77.0": "Install a Tern node's firmware from the project's feed; Show a Tern node's own fix and receiver, and turn it off; Speak version 9 of the companion protocol; Show a Tern node's presence card on its detail; Speak version 7 of the companion protocol (and 4 more).",
         "v2.78.0": "An inkos UI backend, and the client as an inkos app.",
-        "v2.78.1": "The three warnings clang and GCC raised; A write to a radio that has gone resets the link."
+        "v2.78.1": "The three warnings clang and GCC raised; A write to a radio that has gone resets the link.",
+        "v2.79.0": "A radio and a panel the firmware around the client supplies (#510); Build as an ESP-IDF component (#507); Start the text size from the panel's density, not the theme's pixel scale (#511); Keep records of hundreds of kilobytes off the stack (#509) (and 1 more)."
       },
       "previous_names": null,
       "scripts": {
