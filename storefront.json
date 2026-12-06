@@ -6691,7 +6691,7 @@
       "id": "JnlLfPNC5r",
       "storefront_name": "ThorTracker",
       "name": "ThorTracker",
-      "version": "v1.3.3",
+      "version": "v1.3.4",
       "type": "TOOL",
       "description": "Controller-first chiptune tracker for NextUI. Write patterns, shape instruments and export music for classic consoles and computers.",
       "author": "esko997",
@@ -7512,6 +7512,54 @@
       "categories": [
         "ROM Management",
         "Miscellaneous Tools"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
+    },
+    {
+      "id": "3M833NSJYu",
+      "storefront_name": "Slotlike",
+      "name": "Slotlike",
+      "version": "v1.0.0",
+      "type": "TOOL",
+      "description": "Tactile physical-media shelf launcher UI (cartridges \u0026 discs) for NextUI using your existing emulators, ROMs, and boxart",
+      "author": "SerPbone",
+      "repo_url": "https://github.com/Pobega/nextui-slotlike-pak",
+      "previous_repo_urls": null,
+      "release_filename": "Slotlike.pak.zip",
+      "changelog": {
+        "v1.0.0": "Production release featuring SVG-rendered cartridges, jewel cases, discs, and real-world console decks; built-in SL-80 Label Printer with ScreenScraper matching and offline cache; four themes with dark/light modes; WAV sound effects with per-theme overrides; and h700 + tg5040 support."
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": [
+        "docs/images/hero_card_fan_dark.png",
+        "docs/images/themes_showcase.png"
+      ],
+      "platforms": [
+        "h700",
+        "tg5040"
+      ],
+      "categories": [
+        "ROM Management",
+        "System",
+        "Media",
+        "Customization"
       ],
       "large_pak": false,
       "disabled": false,
