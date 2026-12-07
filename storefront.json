@@ -7521,7 +7521,7 @@
       "id": "3M833NSJYu",
       "storefront_name": "Slotlike",
       "name": "Slotlike",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "type": "TOOL",
       "description": "Tactile physical-media shelf launcher UI (cartridges \u0026 discs) for NextUI using your existing emulators, ROMs, and boxart",
       "author": "SerPbone",
@@ -7529,7 +7529,8 @@
       "previous_repo_urls": null,
       "release_filename": "Slotlike.pak.zip",
       "changelog": {
-        "v1.0.0": "Production release featuring SVG-rendered cartridges, jewel cases, discs, and real-world console decks; built-in SL-80 Label Printer with ScreenScraper matching and offline cache; four themes with dark/light modes; WAV sound effects with per-theme overrides; and h700 + tg5040 support."
+        "v1.0.0": "Production release featuring SVG-rendered cartridges, jewel cases, discs, and real-world console decks; built-in SL-80 Label Printer with ScreenScraper matching and offline cache; four themes with dark/light modes; WAV sound effects with per-theme overrides; and h700 + tg5040 support.",
+        "v1.1.0": "Added tg5050 (TrimUI Smart Pro S / Brick Pro) support; right-aligned region/variant tags for duplicate ROM titles in Add Game; enlarged Nintendo DS cartridge shelf size; prewarmed smooth symmetric neighbor fade-in on boot and emulator exit; fixed PSX jewel case tray sliver at end of disc eject; and hid Editorial Ink / Hi-Fi bottom rule in menus and overlays."
       },
       "previous_names": null,
       "scripts": {
@@ -7553,7 +7554,8 @@
       ],
       "platforms": [
         "h700",
-        "tg5040"
+        "tg5040",
+        "tg5050"
       ],
       "categories": [
         "ROM Management",
