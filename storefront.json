@@ -2534,7 +2534,7 @@
       "id": "nQ4wT7bL3j",
       "storefront_name": "Music Player",
       "name": "Music Player",
-      "version": "v1.19.0",
+      "version": "v1.20.0",
       "type": "TOOL",
       "description": "A comprehensive music playback application for NextUI featuring local file playback, online radio streaming, and music downloading.",
       "author": "nborodikhin",
@@ -2542,7 +2542,6 @@
       "previous_repo_urls": null,
       "release_filename": "Music.Player.pak.zip",
       "changelog": {
-        "v1.10.0": "Allow to add folder to a playlist, usability updates",
         "v1.11.0": "Rebuild against NextUI 6.13x",
         "v1.12.0": "Rebuild against NextUI 6.14",
         "v1.13.0": "Add JPN radio stations, don't rewrite NextUI settings",
@@ -2552,7 +2551,7 @@
         "v1.17.0": "UI improvements, spectrum on all playing screens, Miyoo jpeg",
         "v1.18.1": "Anbernic H700 support, better HDMI/BT/USB playback, pitch-preserving speedup, better MP3 seeking and OGG metadata support, beta update channel",
         "v1.19.0": "Improve Unicode and CJK tag support",
-        "v1.9.0": "Fix regression in scrolling text display"
+        "v1.20.0": "New UI framework, UI unification and improvements"
       },
       "previous_names": null,
       "scripts": {
