@@ -1041,7 +1041,7 @@
       "id": "fW6pX3kB9v",
       "storefront_name": "Nintendo DS (DraStic)",
       "name": "NDS",
-      "version": "0.15.2",
+      "version": "0.15.3",
       "type": "EMU",
       "description": "Runs drastic in standalone mode for the specified rom",
       "author": "josegonzalez",
@@ -7603,6 +7603,52 @@
       "platforms": [
         "tg5040",
         "tg5050",
+        "h700"
+      ],
+      "categories": [
+        "Emulators"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
+    },
+    {
+      "id": "MGcg9vSA2L",
+      "storefront_name": "arqGBA",
+      "name": "arqGBA",
+      "version": "v1.2.0",
+      "type": "EMU",
+      "description": "arqGBA (formerly armGBA) libretro core for Game Boy Advance, Game Boy, Game Boy Color, and Mega Duck, with an ARM64 recompiler for low-power handhelds.",
+      "author": "bmpriest",
+      "repo_url": "https://github.com/bmpriest/nextui-arqgba-pak",
+      "previous_repo_urls": null,
+      "release_filename": "arqGBA.pak.zip",
+      "changelog": {
+        "v1.0.0": "Initial release. armGBA 1.6 core pinned to upstream edc2e21, the build spruce ships, so NextUI and spruce devices can play together over Netplay.",
+        "v1.1.0": "armGBA 2.1 core (upstream v2.1, a7eb554). Game Boy and Game Boy Color now run on armGBA's own armGB core instead of Gambatte, Game Boy cheats are supported, and GBA idle loops are faster. Netplay with spruce needs armGBA 2.1 on the spruce device too.",
+        "v1.2.0": "Renamed arqGBA.pak, after upstream's new name. Netplay with spruce will work as before. The Options menu now aligns with NextUI."
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": [],
+      "platforms": [
+        "tg5040",
+        "tg5050",
+        "my355",
         "h700"
       ],
       "categories": [
