@@ -1350,6 +1350,14 @@
       "categories": [
         "Emulators"
       ]
+    },
+    {
+      "id": "MGcg9vSA2L",
+      "storefront_name": "arqGBA",
+      "repo_url": "https://github.com/bmpriest/nextui-arqgba-pak",
+      "categories": [
+        "Emulators"
+      ]
     }
   ],
   "experimental_paks": [
