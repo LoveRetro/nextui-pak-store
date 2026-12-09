@@ -6047,7 +6047,7 @@
       "id": "FKA4skAY1e",
       "storefront_name": "Nintendo DS (DSperate)",
       "name": "DSP",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "type": "EMU",
       "description": "Runs DSperate in standalone mode for the specified rom",
       "author": "josegonzalez",
@@ -7095,7 +7095,7 @@
       "id": "zy5udH7Q6w",
       "storefront_name": "Twill Studio",
       "name": "Twill Studio",
-      "version": "v0.9.6",
+      "version": "v0.9.7",
       "type": "TOOL",
       "description": "A piano-roll groovebox: write songs note by note with the d-pad on eight tracks, with twenty-four synth engines and a sampler, then arrange, mix and render them to WAV or stems. Songs and samples are kept in TwillStudio/ on the SD card, outside the pak.",
       "author": "Liminal Kid",
@@ -7520,7 +7520,7 @@
       "id": "3M833NSJYu",
       "storefront_name": "Slotlike",
       "name": "Slotlike",
-      "version": "v1.2.2",
+      "version": "v1.3.0",
       "type": "TOOL",
       "description": "Tactile physical-media shelf launcher UI (cartridges \u0026 discs) for NextUI using your existing emulators, ROMs, and boxart",
       "author": "SerPbone",
@@ -7532,7 +7532,8 @@
         "v1.1.0": "Added tg5050 (TrimUI Smart Pro S / Brick Pro) support; right-aligned region/variant tags for duplicate ROM titles in Add Game; enlarged Nintendo DS cartridge shelf size; prewarmed smooth symmetric neighbor fade-in on boot and emulator exit; fixed PSX jewel case tray sliver at end of disc eject; and hid Editorial Ink / Hi-Fi bottom rule in menus and overlays.",
         "v1.2.0": "Rebuilt all 10 handheld console decks (GB, GBC, GBA, NDS, Game Gear, Neo Geo Pocket, WonderSwan, Virtual Boy, PICO-8, and PSP) from real hardware; added animated PSP UMD door closing and per-handheld cartridge slot clipping; enlarged PSP cases and UMDs to match the PSP UMD bay; added tg5050 to CI builds; and simplified the Makefile and build scripts.",
         "v1.2.1": "Fixed multi-disc .m3u games inside subfolders with parentheses in their folder names (such as region tags like (USA)) failing to appear on the shelf or auto-resume.",
-        "v1.2.2": "Fixed Disable Emulator Menus and Simple Mode settings being ignored on handhelds with minimal BusyBox (such as TrimUI Brick) due to non-portable tr character classes in launch.sh."
+        "v1.2.2": "Fixed Disable Emulator Menus and Simple Mode settings being ignored on handhelds with minimal BusyBox (such as TrimUI Brick) due to non-portable tr character classes in launch.sh.",
+        "v1.3.0": "Rebuilt all 16 home console decks at 1:1 real-world scale relative to their cartridges and discs (Virtual Boy, NES, SNES, N64, Famicom Disk System, Genesis, 32X, Master System, Sega CD, Saturn, Dreamcast, PlayStation, TurboGrafx-16, Atari 2600, MSX, and Neo Geo AES); added an Atari 2600 cartridge backside shell with a smooth 3D flip animation on insert and eject; added Sega Saturn to the console showcase; and added explicit arqGBA core tag support."
       },
       "previous_names": null,
       "scripts": {
