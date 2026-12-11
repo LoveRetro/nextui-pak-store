@@ -6225,7 +6225,7 @@
       "id": "latdyBVd4L",
       "storefront_name": "Dreamcast (Deadcast)",
       "name": "DC-DEADCAST",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "type": "EMU",
       "description": "A performance-focused Dreamcast emulator with recomp modules.",
       "author": "tyrannotorus",
@@ -6243,7 +6243,8 @@
         "1.2.6": "- Increased performance",
         "1.2.7": "- Claude is an idiot. The dev made me write this.",
         "1.2.8": "- Performance improvements (Windows CE games, code generation, dispatch, vertex submission, state loads)",
-        "1.3.0": "- Anbernic H700 handhelds (RG40XXH, RG SP)\n- Sega Rally 2 (USA) no longer hangs after loading"
+        "1.3.0": "- Anbernic H700 handhelds (RG40XXH, RG SP)\n- Sega Rally 2 (USA) no longer hangs after loading",
+        "1.3.1": "- Fixed Marvel vs. Capcom 2 graphics corruption\n- Fixed Recomp Store not loading"
       },
       "previous_names": null,
       "scripts": {
@@ -6377,7 +6378,7 @@
       "id": "Dd5GYkb1aF",
       "storefront_name": "PSP (Deadstation Portable)",
       "name": "PSP-DEADSTATION-PORTABLE",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "type": "EMU",
       "description": "A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules.",
       "author": "tyrannotorus",
@@ -6390,7 +6391,8 @@
         "1.2.0": "- Faster graphics / vector math.\n- Menu buttons no longer reach the game.\n- Fixed a bug that could crash a game in rare cases.",
         "1.3.0": "- Performance improvements.",
         "1.3.1": "- Small performance improvements.",
-        "1.3.2": "- Fixed volume issue"
+        "1.3.2": "- Fixed volume issue",
+        "1.4.0": "- H700 Device Support (RG40XXH, RG SP)\n- D-Pad option in Options \u003e Emulator\n- Fixed a bug that could crash a game in rare cases"
       },
       "previous_names": null,
       "scripts": {
@@ -6410,7 +6412,8 @@
       "update_ignore": null,
       "screenshots": null,
       "platforms": [
-        "tg5040"
+        "tg5040",
+        "h700"
       ],
       "categories": [
         "Emulators"
@@ -7526,7 +7529,7 @@
       "id": "3M833NSJYu",
       "storefront_name": "Slotlike",
       "name": "Slotlike",
-      "version": "v2.0.2",
+      "version": "v2.0.4",
       "type": "TOOL",
       "description": "Tactile physical-media shelf launcher UI (cartridges \u0026 discs) for NextUI using your existing emulators, ROMs, and boxart",
       "author": "SerPbone",
@@ -7542,7 +7545,9 @@
         "v1.3.0": "Rebuilt all 16 home console decks at 1:1 real-world scale relative to their cartridges and discs (Virtual Boy, NES, SNES, N64, Famicom Disk System, Genesis, 32X, Master System, Sega CD, Saturn, Dreamcast, PlayStation, TurboGrafx-16, Atari 2600, MSX, and Neo Geo AES); added an Atari 2600 cartridge backside shell with a smooth 3D flip animation on insert and eject; added Sega Saturn to the console showcase; and added explicit arqGBA core tag support.",
         "v2.0.0": "Major UX update: Hold A to reorder games, Hold Y to remove, and Hold B to exit. Replaced top HUD popups with physical side sliders. Also adds flip-top clamshell disc loading for PSX, Dreamcast, Saturn, and Sega CD, and fixes lag on large ROM libraries.",
         "v2.0.1": "Redesigned the SL-80 Label Printer as a compact retro platen deck extending from the bottom edge for extra room on larger disc cases. Polished shelf UX: Hold-A reorder now wraps continuously around the ends of your list, Hold-Y removal glides the next game smoothly into focus, and holding the power button now waits past the 0.5s sleep-tap window before closing the shutter so releasing early cancels safely instead of sleeping.",
-        "v2.0.2": "Fixed Add Game showing no games when ROMs are organized inside per-game or nested subfolders (such as Game Boy/GameName/GameName.gb or category folders)."
+        "v2.0.2": "Fixed Add Game showing no games when ROMs are organized inside per-game or nested subfolders (such as Game Boy/GameName/GameName.gb or category folders).",
+        "v2.0.3": "Fixed Sega Mega Drive .md ROMs and PICO-8 .p8.png cartridges being filtered out during ROM scanning.",
+        "v2.0.4": "Fixed held directions getting stuck when booting or opening Slotlike while holding the D-pad or stick."
       },
       "previous_names": null,
       "scripts": {
