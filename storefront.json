@@ -4458,7 +4458,7 @@
       "id": "yo3jvTpTvf",
       "storefront_name": "Trimpod Classic",
       "name": "Trimpod Classic",
-      "version": "v1.0.16",
+      "version": "v1.1.1",
       "type": "TOOL",
       "description": "An iPod Classic-inspired, offline music player for the TrimUI Brick/Hammer with winamp-like visualizations.",
       "author": "tyrannotorus",
@@ -4480,7 +4480,9 @@
         "v1.0.6": "Fixed music playing about 8% too fast (roughly 1.4 semitones sharp). USB-C headphones work again, with in-app volume control. Powering off a Bluetooth speaker no longer crashes the app. Unplugging headphones or losing a Bluetooth device now pauses playback instead of switching to the internal speaker.",
         "v1.0.7": "Added Themes with Dark, Light, and a third ink variant per color. Volume bar now reads 'Volume X/40'. Fixed: playlist song menu not sliding back on close, status bar showing '.trimpod_queue', divider line ignoring the foreground color, and Now Playing spacing/status-bar text alignment.",
         "v1.0.8": "Audiobook support for .m4b files: each book resumes from where you left off, and L2/R2 skip between chapters.",
-        "v1.0.9": "Indexing shows a Scanning Library progress screen instead of a blank screen. Adding or removing a library folder reindexes immediately. Launch after a library change no longer stalls for ~15 s."
+        "v1.0.9": "Indexing shows a Scanning Library progress screen instead of a blank screen. Adding or removing a library folder reindexes immediately. Launch after a library change no longer stalls for ~15 s.",
+        "v1.1.0": "- Anbernic H700 support\n- HEVC video support\n- Fills any screen shape without stretching\n- Charge Limit works on Brick and H700",
+        "v1.1.1": "- USB-C headphones work on H700\n- Closing the lid locks the buttons and turns off the screen"
       },
       "previous_names": null,
       "scripts": {
@@ -4502,7 +4504,8 @@
         "screenshots/trimpod-amber-main-menu.jpg"
       ],
       "platforms": [
-        "tg5040"
+        "tg5040",
+        "h700"
       ],
       "categories": [
         "Media"
@@ -6222,7 +6225,7 @@
       "id": "latdyBVd4L",
       "storefront_name": "Dreamcast (Deadcast)",
       "name": "DC-DEADCAST",
-      "version": "1.2.8",
+      "version": "1.3.0",
       "type": "EMU",
       "description": "A performance-focused Dreamcast emulator with recomp modules.",
       "author": "tyrannotorus",
@@ -6239,7 +6242,8 @@
         "1.2.5": "- Faster CPU emulation in all games\n- Faster disc boot\n- Fixed distant textures blanking\n- Fixed save states failing to load",
         "1.2.6": "- Increased performance",
         "1.2.7": "- Claude is an idiot. The dev made me write this.",
-        "1.2.8": "- Performance improvements (Windows CE games, code generation, dispatch, vertex submission, state loads)"
+        "1.2.8": "- Performance improvements (Windows CE games, code generation, dispatch, vertex submission, state loads)",
+        "1.3.0": "- Anbernic H700 handhelds (RG40XXH, RG SP)\n- Sega Rally 2 (USA) no longer hangs after loading"
       },
       "previous_names": null,
       "scripts": {
@@ -6263,7 +6267,8 @@
         "screenshots/nba-2k2.png"
       ],
       "platforms": [
-        "tg5040"
+        "tg5040",
+        "h700"
       ],
       "categories": [
         "Emulators"
@@ -7521,7 +7526,7 @@
       "id": "3M833NSJYu",
       "storefront_name": "Slotlike",
       "name": "Slotlike",
-      "version": "v2.0.0",
+      "version": "v2.0.2",
       "type": "TOOL",
       "description": "Tactile physical-media shelf launcher UI (cartridges \u0026 discs) for NextUI using your existing emulators, ROMs, and boxart",
       "author": "SerPbone",
@@ -7535,7 +7540,9 @@
         "v1.2.1": "Fixed multi-disc .m3u games inside subfolders with parentheses in their folder names (such as region tags like (USA)) failing to appear on the shelf or auto-resume.",
         "v1.2.2": "Fixed Disable Emulator Menus and Simple Mode settings being ignored on handhelds with minimal BusyBox (such as TrimUI Brick) due to non-portable tr character classes in launch.sh.",
         "v1.3.0": "Rebuilt all 16 home console decks at 1:1 real-world scale relative to their cartridges and discs (Virtual Boy, NES, SNES, N64, Famicom Disk System, Genesis, 32X, Master System, Sega CD, Saturn, Dreamcast, PlayStation, TurboGrafx-16, Atari 2600, MSX, and Neo Geo AES); added an Atari 2600 cartridge backside shell with a smooth 3D flip animation on insert and eject; added Sega Saturn to the console showcase; and added explicit arqGBA core tag support.",
-        "v2.0.0": "Major UX update: Hold A to reorder games, Hold Y to remove, and Hold B to exit. Replaced top HUD popups with physical side sliders. Also adds flip-top clamshell disc loading for PSX, Dreamcast, Saturn, and Sega CD, and fixes lag on large ROM libraries."
+        "v2.0.0": "Major UX update: Hold A to reorder games, Hold Y to remove, and Hold B to exit. Replaced top HUD popups with physical side sliders. Also adds flip-top clamshell disc loading for PSX, Dreamcast, Saturn, and Sega CD, and fixes lag on large ROM libraries.",
+        "v2.0.1": "Redesigned the SL-80 Label Printer as a compact retro platen deck extending from the bottom edge for extra room on larger disc cases. Polished shelf UX: Hold-A reorder now wraps continuously around the ends of your list, Hold-Y removal glides the next game smoothly into focus, and holding the power button now waits past the 0.5s sleep-tap window before closing the shutter so releasing early cancels safely instead of sleeping.",
+        "v2.0.2": "Fixed Add Game showing no games when ROMs are organized inside per-game or nested subfolders (such as Game Boy/GameName/GameName.gb or category folders)."
       },
       "previous_names": null,
       "scripts": {
@@ -7555,7 +7562,9 @@
       "update_ignore": null,
       "screenshots": [
         "docs/images/hero_card_fan_dark.png",
-        "docs/images/themes_showcase.png"
+        "docs/images/themes_showcase.png",
+        "docs/images/label_printer.png",
+        "docs/images/consoles_showcase.png"
       ],
       "platforms": [
         "h700",
