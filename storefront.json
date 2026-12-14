@@ -6378,7 +6378,7 @@
       "id": "Dd5GYkb1aF",
       "storefront_name": "PSP (Deadstation Portable)",
       "name": "PSP-DEADSTATION-PORTABLE",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "type": "EMU",
       "description": "A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules.",
       "author": "tyrannotorus",
@@ -6392,7 +6392,8 @@
         "1.3.0": "- Performance improvements.",
         "1.3.1": "- Small performance improvements.",
         "1.3.2": "- Fixed volume issue",
-        "1.4.0": "- H700 Device Support (RG40XXH, RG SP)\n- D-Pad option in Options \u003e Emulator\n- Fixed a bug that could crash a game in rare cases"
+        "1.4.0": "- H700 Device Support (RG40XXH, RG SP)\n- D-Pad option in Options \u003e Emulator\n- Fixed a bug that could crash a game in rare cases",
+        "1.4.1": "- Recomp Store loads again\n- Recomp modules on H700\n- Burnout Legends no longer crashes on H700"
       },
       "previous_names": null,
       "scripts": {
@@ -6525,7 +6526,7 @@
       "id": "hqGpFnp1Bo",
       "storefront_name": "Netplay",
       "name": "Netplay",
-      "version": "v1.3.1",
+      "version": "v1.3.3",
       "type": "TOOL",
       "description": "Multiplayer for two to four handhelds: shared-screen, linked-console and DS local wireless play over LAN, and two-player internet play (beta).",
       "author": "bmpriest",
@@ -6536,8 +6537,10 @@
         "v1.0.0": "First official release. Play together on NextUI or Spruce devices. Check github for previous version notes.",
         "v1.1.0": "Added initial usb cable support. Best support for TrimUI Bricks. Also added explicit Game Gear Link support via GearSystem.",
         "v1.2.0": "Internet play (beta): host a room, share its number and passkey. Rollback (experimental) for less input lag in shared-screen games. Input delay follows the Wi-Fi during play.",
-        "v1.3.0": "Three and four players on LAN and ad hoc, with spectators. New link systems: Neo Geo Pocket, WonderSwan and Gamate; gpSP Plus for GBA; Nintendo 64 on 64-bit spruce devices. Onion/RedOnion app for the Miyoo Mini Plus and Mini Flip. A system no core can share plays offline instead of out of step.",
-        "v1.3.1": "Fixes: every platform on the same mGBA build; the paired cores (Gamate, mGBA, WonderSwan, Neo Geo Pocket resync) load a state into both consoles or neither."
+        "v1.3.0": "Three and four players on LAN and ad hoc. New link systems: Neo Geo Pocket, WonderSwan, Gamate, and N64 on spruce. A new app for Onion on the Miyoo Mini Plus and Mini Flip.",
+        "v1.3.1": "Fixes: every platform runs the same mGBA build, and paired cores resync reliably.",
+        "v1.3.2": "Fixes Pokémon trades between different GBA games, and spruce and Onion keep your save when a session uses another core. With 3-4 players, a device gone for a minute leaves the session. Also fixes DSP.pak updates on NextUI and power save on Onion.",
+        "v1.3.3": "Fixes armGBA on spruce, which now ships it as arqGBA."
       },
       "previous_names": null,
       "scripts": {
@@ -7104,7 +7107,7 @@
       "id": "zy5udH7Q6w",
       "storefront_name": "Twill Studio",
       "name": "Twill Studio",
-      "version": "v0.9.8",
+      "version": "v0.9.9",
       "type": "TOOL",
       "description": "A piano-roll groovebox: write songs note by note with the d-pad on eight tracks, with twenty-four synth engines and a sampler, then arrange, mix and render them to WAV or stems. Songs and samples are kept in TwillStudio/ on the SD card, outside the pak.",
       "author": "Liminal Kid",
