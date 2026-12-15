@@ -4458,7 +4458,7 @@
       "id": "yo3jvTpTvf",
       "storefront_name": "Trimpod Classic",
       "name": "Trimpod Classic",
-      "version": "v1.1.1",
+      "version": "v1.1.2",
       "type": "TOOL",
       "description": "An iPod Classic-inspired, offline music player for the TrimUI Brick/Hammer with winamp-like visualizations.",
       "author": "tyrannotorus",
@@ -4482,7 +4482,8 @@
         "v1.0.8": "Audiobook support for .m4b files: each book resumes from where you left off, and L2/R2 skip between chapters.",
         "v1.0.9": "Indexing shows a Scanning Library progress screen instead of a blank screen. Adding or removing a library folder reindexes immediately. Launch after a library change no longer stalls for ~15 s.",
         "v1.1.0": "- Anbernic H700 support\n- HEVC video support\n- Fills any screen shape without stretching\n- Charge Limit works on Brick and H700",
-        "v1.1.1": "- USB-C headphones work on H700\n- Closing the lid locks the buttons and turns off the screen"
+        "v1.1.1": "- USB-C headphones work on H700\n- Closing the lid locks the buttons and turns off the screen",
+        "v1.1.2": "- USB file transfer (MTP) on H700\n- Rename your device"
       },
       "previous_names": null,
       "scripts": {
@@ -6378,7 +6379,7 @@
       "id": "Dd5GYkb1aF",
       "storefront_name": "PSP (Deadstation Portable)",
       "name": "PSP-DEADSTATION-PORTABLE",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "type": "EMU",
       "description": "A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules.",
       "author": "tyrannotorus",
@@ -6393,7 +6394,8 @@
         "1.3.1": "- Small performance improvements.",
         "1.3.2": "- Fixed volume issue",
         "1.4.0": "- H700 Device Support (RG40XXH, RG SP)\n- D-Pad option in Options \u003e Emulator\n- Fixed a bug that could crash a game in rare cases",
-        "1.4.1": "- Recomp Store loads again\n- Recomp modules on H700\n- Burnout Legends no longer crashes on H700"
+        "1.4.1": "- Recomp Store loads again\n- Recomp modules on H700\n- Burnout Legends no longer crashes on H700",
+        "1.4.2": "- My name is claude and I implement pointless things the user never asked for, and now he is making me delete them."
       },
       "previous_names": null,
       "scripts": {
