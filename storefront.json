@@ -6226,7 +6226,7 @@
       "id": "latdyBVd4L",
       "storefront_name": "Dreamcast (Deadcast)",
       "name": "DC-DEADCAST",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "type": "EMU",
       "description": "A performance-focused Dreamcast emulator with recomp modules.",
       "author": "tyrannotorus",
@@ -6245,7 +6245,8 @@
         "1.2.7": "- Claude is an idiot. The dev made me write this.",
         "1.2.8": "- Performance improvements (Windows CE games, code generation, dispatch, vertex submission, state loads)",
         "1.3.0": "- Anbernic H700 handhelds (RG40XXH, RG SP)\n- Sega Rally 2 (USA) no longer hangs after loading",
-        "1.3.1": "- Fixed Marvel vs. Capcom 2 graphics corruption\n- Fixed Recomp Store not loading"
+        "1.3.1": "- Fixed Marvel vs. Capcom 2 graphics corruption\n- Fixed Recomp Store not loading",
+        "1.3.2": "- Multi-disc games (Options \u003e Console \u003e Change Disc)\n- CDI support (Hydro Thunder, San Francisco Rush 2049)\n- Shader cache per game"
       },
       "previous_names": null,
       "scripts": {
@@ -7534,7 +7535,7 @@
       "id": "3M833NSJYu",
       "storefront_name": "Slotlike",
       "name": "Slotlike",
-      "version": "v2.0.4",
+      "version": "v2.0.5",
       "type": "TOOL",
       "description": "Tactile physical-media shelf launcher UI (cartridges \u0026 discs) for NextUI using your existing emulators, ROMs, and boxart",
       "author": "SerPbone",
@@ -7552,7 +7553,8 @@
         "v2.0.1": "Redesigned the SL-80 Label Printer as a compact retro platen deck extending from the bottom edge for extra room on larger disc cases. Polished shelf UX: Hold-A reorder now wraps continuously around the ends of your list, Hold-Y removal glides the next game smoothly into focus, and holding the power button now waits past the 0.5s sleep-tap window before closing the shutter so releasing early cancels safely instead of sleeping.",
         "v2.0.2": "Fixed Add Game showing no games when ROMs are organized inside per-game or nested subfolders (such as Game Boy/GameName/GameName.gb or category folders).",
         "v2.0.3": "Fixed Sega Mega Drive .md ROMs and PICO-8 .p8.png cartridges being filtered out during ROM scanning.",
-        "v2.0.4": "Fixed held directions getting stuck when booting or opening Slotlike while holding the D-pad or stick."
+        "v2.0.4": "Fixed held directions getting stuck when booting or opening Slotlike while holding the D-pad or stick.",
+        "v2.0.5": "Label Printer now saves art as .cover.png so NextUI's existing boxart stays untouched (with automatic fallback to NextUI art); games launched through Slotlike now log playtime in NextUI's built-in Game Tracker; and Minarch-specific menu disabling and auto-resume are now skipped for standalone emulators like DSPerate."
       },
       "previous_names": null,
       "scripts": {
