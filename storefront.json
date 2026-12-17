@@ -4458,7 +4458,7 @@
       "id": "yo3jvTpTvf",
       "storefront_name": "Trimpod Classic",
       "name": "Trimpod Classic",
-      "version": "v1.1.2",
+      "version": "v1.1.3",
       "type": "TOOL",
       "description": "An iPod Classic-inspired, offline music player for the TrimUI Brick/Hammer with winamp-like visualizations.",
       "author": "tyrannotorus",
@@ -4483,7 +4483,8 @@
         "v1.0.9": "Indexing shows a Scanning Library progress screen instead of a blank screen. Adding or removing a library folder reindexes immediately. Launch after a library change no longer stalls for ~15 s.",
         "v1.1.0": "- Anbernic H700 support\n- HEVC video support\n- Fills any screen shape without stretching\n- Charge Limit works on Brick and H700",
         "v1.1.1": "- USB-C headphones work on H700\n- Closing the lid locks the buttons and turns off the screen",
-        "v1.1.2": "- USB file transfer (MTP) on H700\n- Rename your device"
+        "v1.1.2": "- USB file transfer (MTP) on H700\n- Rename your device",
+        "v1.1.3": "- Allow blank device names"
       },
       "previous_names": null,
       "scripts": {
@@ -7679,6 +7680,47 @@
       ],
       "categories": [
         "Emulators"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
+    },
+    {
+      "id": "0nq92oNglq",
+      "storefront_name": "Pocket Terrain II",
+      "name": "Pocket Terrain II",
+      "version": "v2.4.9",
+      "type": "TOOL",
+      "description": "A controller-first 3D landscape toy. Sculpt terrain, place objects, and bring a tiny world to life with skies, fog, and animation.",
+      "author": "Cyber-Cafe",
+      "repo_url": "https://github.com/cybrcafe/pocket-terrain-ii",
+      "previous_repo_urls": null,
+      "release_filename": "Pocket.Terrain.II.pak.zip",
+      "changelog": {
+        "v2.4.9": "First Pak Store package, using the Pocket Terrain II 2.49 TrimUI Brick Pro / NextUI build."
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "tg5040"
+      ],
+      "categories": [
+        "Miscellaneous Tools"
       ],
       "large_pak": false,
       "disabled": false,
