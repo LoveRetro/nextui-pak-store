@@ -7689,15 +7689,16 @@
       "id": "0nq92oNglq",
       "storefront_name": "Pocket Terrain II",
       "name": "Pocket Terrain II",
-      "version": "v2.4.9",
+      "version": "v2.5.0",
       "type": "TOOL",
-      "description": "A controller-first 3D landscape toy. Sculpt terrain, place objects, and bring a tiny world to life with skies, fog, and animation.",
+      "description": "A controller-first 3D landscape toy with 32 worlds, props, weather and animation. Brick Pro beta. Physical testing pending.",
       "author": "Cyber-Cafe",
       "repo_url": "https://github.com/cybrcafe/pocket-terrain-ii",
       "previous_repo_urls": null,
       "release_filename": "Pocket.Terrain.II.pak.zip",
       "changelog": {
-        "v2.4.9": "First Pak Store package, using the Pocket Terrain II 2.49 TrimUI Brick Pro / NextUI build."
+        "v2.4.9": "First Pak Store package, using the Pocket Terrain II 2.49 TrimUI Brick Pro / NextUI build.",
+        "v2.5.0": "Brick Pro beta. 32 worlds, 120 starting views, editable foundations and planes, and Smart Randomize. ARM64 launcher tested in emulation. Physical hardware testing pending. Back up your current Pak and keep .userdata intact."
       },
       "previous_names": null,
       "scripts": {
