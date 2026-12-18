@@ -6285,7 +6285,7 @@
       "id": "lmwlIooQTW",
       "storefront_name": "ChooChooTracker",
       "name": "ChooChooTracker",
-      "version": "v1.0.27-beta",
+      "version": "v1.0.28-beta",
       "type": "TOOL",
       "description": "A portable music tracker combining classic sound chips, modern synth engines and samples.",
       "author": "ChooChooTracker contributors",
@@ -6299,7 +6299,8 @@
         "v1.0.24-alpha": "Add MIDI note recording and browser audition, on-the-fly Simplified editing, track audio cross-modulation and vocoder, Fatty and DigiSophie engines, Echoverb and sequencer FX. Improve handheld remapping and calibration, exports, modulation cleanup and packaging; add experimental universal macOS builds.",
         "v1.0.25-alpha": "Add Launchpad Mini MK3 navigation, Link Audio with receive and stereo compensation, MIDI CC recording, curved modulation transitions, NTH loop conditions and bounded undo/redo. Improve track-banked allocation, retained picker destinations, AY Trance Gates and handheld behavior; fix Layer/Tilt clicks and cursor visibility.",
         "v1.0.26-alpha": "Add spatial insert effects with track sidechain ducking, browser WAV audition and an experimental SNDStation package. Improve NextUI H700 support, USB audio capture, multiple gamepads, tap tempo and Simplified Song creation; fix Classic pattern allocation and controller navigation.",
-        "v1.0.27-beta": "Add native CLAP instruments, effects and presets, Fatclipper, Transient and Amp inserts, and experimental PS4 and Haiku/RenkuOS ports. Improve MIDI note length and legato, Classic chain navigation and insert controls."
+        "v1.0.27-beta": "Add native CLAP instruments, effects and presets, Fatclipper, Transient and Amp inserts, and experimental PS4 and Haiku/RenkuOS ports. Improve MIDI note length and legato, Classic chain navigation and insert controls.",
+        "v1.0.28-beta": "Add compact multitrack phrase editing, a vertical mixer with stereo meters, dynamics gain-reduction displays and clearer nonlinear dB graduations. Remember mixer layout and phrase zoom."
       },
       "previous_names": null,
       "scripts": {
@@ -7248,7 +7249,7 @@
       "id": "v9R1rjc2RK",
       "storefront_name": "Gamebuino Classic",
       "name": "GBUC",
-      "version": "v1.0.1",
+      "version": "v1.1.0",
       "type": "EMU",
       "description": "Gamebuino Classic (ATmega328P, Nokia 5110 84x48) libretro core: plays .hex game images at full speed with mono audio. No SD-card emulation in v1.",
       "author": "Andrii Ivushkin",
@@ -7257,7 +7258,8 @@
       "release_filename": "GBUC.pakz",
       "changelog": {
         "v1.0.0": "Initial release",
-        "v1.0.1": "Added binaries for tg5050, my355, h700 (untested)"
+        "v1.0.1": "Added binaries for tg5050, my355, h700 (untested)",
+        "v1.1.0": "GBUC 1.1.0 adds a read-only SD card: the core reads Saves/GBUC/SDCARD.IMG, and the menu option gbuc_sd_enabled controls it. The core fixes a carry swap in ADIW and SBIW that corrupted the guest's millis() counter. sd.c sizes the card image with lseek, because fstat needs GLIBC 2.33 and broke the audit gate. The build ships TOP_CAP.HEX as a third sample game, sourced from its build output."
       },
       "previous_names": null,
       "scripts": {
