@@ -6336,7 +6336,7 @@
       "id": "foq9nB261e",
       "storefront_name": "Startup Speeder Upper",
       "name": "Startup Speeder Upper",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "type": "TOOL",
       "description": "Makes the TrimUI Brick, Brick Hammer and Brick Pro start in under 6 seconds instead of 15. One button to speed up, one button to undo.",
       "author": "pvaibhav",
@@ -6345,7 +6345,8 @@
       "release_filename": "Startup.Speeder.Upper.pakz",
       "changelog": {
         "1.0.0": "First release.",
-        "1.1.0": "Now compatible with the web installer."
+        "1.1.0": "Now compatible with the web installer.",
+        "1.1.1": "Recognize NextUI boot hooks moved into .system/common/launch.sh."
       },
       "previous_names": null,
       "scripts": {
