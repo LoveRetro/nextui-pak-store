@@ -7729,6 +7729,45 @@
       "large_pak": false,
       "disabled": false,
       "experimental": false
+    },
+    {
+      "id": "Moq6Aa4eNd",
+      "storefront_name": "BR34KSPAM",
+      "name": "BR34KSPAM",
+      "version": "v0.3.17",
+      "type": "TOOL",
+      "description": "Break slicer, sampler and 8-bit synth for TrimUI Brick Pro.",
+      "author": "Cyber-Café",
+      "repo_url": "https://github.com/cybrcafe/br34kspam",
+      "previous_repo_urls": null,
+      "release_filename": "BR34KSPAM.pak.zip",
+      "changelog": null,
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "tg5040"
+      ],
+      "categories": [
+        "Media"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
     }
   ],
   "experimental_paks": [
