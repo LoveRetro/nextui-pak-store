@@ -1360,6 +1360,14 @@
       ]
     },
     {
+      "id": "RH4QGWlmQm",
+      "storefront_name": "Goblin Link",
+      "repo_url": "https://github.com/travis-mcdevitt/goblin-link",
+      "categories": [
+        "Developer Tools"
+      ]
+    },
+    {
       "id": "0nq92oNglq",
       "storefront_name": "Pocket Terrain II",
       "repo_url": "https://github.com/cybrcafe/pocket-terrain-ii",
@@ -1399,14 +1407,6 @@
       "repo_url": "https://github.com/lodordev/lodor-nextui",
       "categories": [
         "ROM Management"
-      ]
-    },
-    {
-      "id": "RH4QGWlmQm",
-      "storefront_name": "Goblin Link",
-      "repo_url": "https://github.com/travis-mcdevitt/goblin-link",
-      "categories": [
-        "Developer Tools"
       ]
     },
     {
