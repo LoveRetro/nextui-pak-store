@@ -1382,6 +1382,14 @@
       "categories": [
         "Media"
       ]
+    },
+    {
+      "id": "8yuj9LOOlp",
+      "storefront_name": "Wakapod",
+      "repo_url": "https://github.com/jeremieb/wakapod-clients",
+      "categories": [
+        "Media"
+      ]
     }
   ],
   "experimental_paks": [
