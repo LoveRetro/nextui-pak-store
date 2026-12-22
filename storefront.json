@@ -6227,7 +6227,7 @@
       "id": "latdyBVd4L",
       "storefront_name": "Dreamcast (Deadcast)",
       "name": "DC-DEADCAST",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "type": "EMU",
       "description": "A performance-focused Dreamcast emulator with recomp modules.",
       "author": "tyrannotorus",
@@ -6247,7 +6247,8 @@
         "1.2.8": "- Performance improvements (Windows CE games, code generation, dispatch, vertex submission, state loads)",
         "1.3.0": "- Anbernic H700 handhelds (RG40XXH, RG SP)\n- Sega Rally 2 (USA) no longer hangs after loading",
         "1.3.1": "- Fixed Marvel vs. Capcom 2 graphics corruption\n- Fixed Recomp Store not loading",
-        "1.3.2": "- Multi-disc games (Options \u003e Console \u003e Change Disc)\n- CDI support (Hydro Thunder, San Francisco Rush 2049)\n- Shader cache per game"
+        "1.3.2": "- Multi-disc games (Options \u003e Console \u003e Change Disc)\n- CDI support (Hydro Thunder, San Francisco Rush 2049)\n- Shader cache per game",
+        "1.3.3": "- Fixed Shenmue faces\n- Fixed Grandia II and Skies of Arcadia battle shadows"
       },
       "previous_names": null,
       "scripts": {
