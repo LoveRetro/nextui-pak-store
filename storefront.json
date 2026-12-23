@@ -6227,7 +6227,7 @@
       "id": "latdyBVd4L",
       "storefront_name": "Dreamcast (Deadcast)",
       "name": "DC-DEADCAST",
-      "version": "1.3.3",
+      "version": "1.3.5",
       "type": "EMU",
       "description": "A performance-focused Dreamcast emulator with recomp modules.",
       "author": "tyrannotorus",
@@ -6248,7 +6248,9 @@
         "1.3.0": "- Anbernic H700 handhelds (RG40XXH, RG SP)\n- Sega Rally 2 (USA) no longer hangs after loading",
         "1.3.1": "- Fixed Marvel vs. Capcom 2 graphics corruption\n- Fixed Recomp Store not loading",
         "1.3.2": "- Multi-disc games (Options \u003e Console \u003e Change Disc)\n- CDI support (Hydro Thunder, San Francisco Rush 2049)\n- Shader cache per game",
-        "1.3.3": "- Fixed Shenmue faces\n- Fixed Grandia II and Skies of Arcadia battle shadows"
+        "1.3.3": "- Fixed Shenmue faces\n- Fixed Grandia II and Skies of Arcadia battle shadows",
+        "1.3.4": "- Fast Forward, up to 200%\n- SH-4 overclock, 240 MHz\n- All controls can be remapped or cleared\n- Fixed Save as default",
+        "1.3.5": "- No limit on switching cores"
       },
       "previous_names": null,
       "scripts": {
@@ -6386,7 +6388,7 @@
       "id": "Dd5GYkb1aF",
       "storefront_name": "PSP (Deadstation Portable)",
       "name": "PSP-DEADSTATION-PORTABLE",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "type": "EMU",
       "description": "A performance-focused PSP emulator supporting local multiplayer and downloadable recomp modules.",
       "author": "tyrannotorus",
@@ -6402,7 +6404,8 @@
         "1.3.2": "- Fixed volume issue",
         "1.4.0": "- H700 Device Support (RG40XXH, RG SP)\n- D-Pad option in Options \u003e Emulator\n- Fixed a bug that could crash a game in rare cases",
         "1.4.1": "- Recomp Store loads again\n- Recomp modules on H700\n- Burnout Legends no longer crashes on H700",
-        "1.4.2": "- My name is claude and I implement pointless things the user never asked for, and now he is making me delete them."
+        "1.4.2": "- My name is claude and I implement pointless things the user never asked for, and now he is making me delete them.",
+        "1.4.3": "- Save as default now applies to every game\n- Save State and Load State have no button by default\n- Controls: A clears a button"
       },
       "previous_names": null,
       "scripts": {
