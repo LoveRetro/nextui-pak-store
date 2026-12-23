@@ -6337,9 +6337,9 @@
       "id": "foq9nB261e",
       "storefront_name": "Startup Speeder Upper",
       "name": "Startup Speeder Upper",
-      "version": "1.1.1",
+      "version": "2.0.1",
       "type": "TOOL",
-      "description": "Makes the TrimUI Brick, Brick Hammer and Brick Pro start in under 6 seconds instead of 15. One button to speed up, one button to undo.",
+      "description": "Makes the TrimUI Brick, Brick Hammer and Brick Pro start in about 2.5 seconds instead of 15. One button to speed up, one button to undo.",
       "author": "pvaibhav",
       "repo_url": "https://github.com/pvaibhav/nextui-startup-speeder-upper-pak",
       "previous_repo_urls": null,
@@ -6347,7 +6347,9 @@
       "changelog": {
         "1.0.0": "First release.",
         "1.1.0": "Now compatible with the web installer.",
-        "1.1.1": "Recognize NextUI boot hooks moved into .system/common/launch.sh."
+        "1.1.1": "Recognize NextUI boot hooks moved into .system/common/launch.sh.",
+        "2.0.0": "- Cuts startup down to about 2.5 seconds (from ~6 seconds in v1.x and ~15 seconds stock).\n- A quick tap of the power button now turns the Brick on instead of a long hold.\n- Upgrades cleanly from v1.x without modifying TrimUI's system files.",
+        "2.0.1": "- Fixes turning the Brick on from powered-off falling back to slow startup.\n- Fixes the online installer getting stuck on \"Having a look...\" when another app (like adb) is using the USB port, and makes connecting much faster.\n- Upgrades cleanly from 2.0.0 and 1.x."
       },
       "previous_names": null,
       "scripts": {
@@ -7540,7 +7542,7 @@
       "id": "3M833NSJYu",
       "storefront_name": "Slotlike",
       "name": "Slotlike",
-      "version": "v2.0.6",
+      "version": "v2.0.7",
       "type": "TOOL",
       "description": "Tactile physical-media shelf launcher UI (cartridges \u0026 discs) for NextUI using your existing emulators, ROMs, and boxart",
       "author": "SerPbone",
@@ -7560,7 +7562,8 @@
         "v2.0.3": "Fixed Sega Mega Drive .md ROMs and PICO-8 .p8.png cartridges being filtered out during ROM scanning.",
         "v2.0.4": "Fixed held directions getting stuck when booting or opening Slotlike while holding the D-pad or stick.",
         "v2.0.5": "Label Printer now saves art as .cover.png so NextUI's existing boxart stays untouched (with automatic fallback to NextUI art); games launched through Slotlike now log playtime in NextUI's built-in Game Tracker; and Minarch-specific menu disabling and auto-resume are now skipped for standalone emulators like DSPerate.",
-        "v2.0.6": "Added a NextUI Settings shortcut in the root menu (returns to Slotlike on exit), wired and Bluetooth headphone icons next to Wi-Fi in the header, and left analog stick menu navigation on H700 handhelds."
+        "v2.0.6": "Added a NextUI Settings shortcut in the root menu (returns to Slotlike on exit), wired and Bluetooth headphone icons next to Wi-Fi in the header, and left analog stick menu navigation on H700 handhelds.",
+        "v2.0.7": "Fixed the device staying pinned to the performance CPU governor while browsing Slotlike (from Tools or after exiting a game in boot mode); Slotlike now resets to the auto governor so the device stays cool and saves battery."
       },
       "previous_names": null,
       "scripts": {
@@ -7825,7 +7828,7 @@
       "id": "8yuj9LOOlp",
       "storefront_name": "Wakapod",
       "name": "Wakapod",
-      "version": "v0.1.8",
+      "version": "v0.1.10",
       "type": "TOOL",
       "description": "Your Wakapod podcasts: feed, subscriptions, folders, queue and player, in sync with the other Wakapod apps. Sign in at wakapod.app/link.",
       "author": "Wakapod",
@@ -7834,13 +7837,15 @@
       "release_filename": "Wakapod.pak.zip",
       "changelog": {
         "v0.1.1": "First public release: sign in with a code at wakapod.app/link, play the episode you were listening to, skip, save.",
+        "v0.1.10": "Session counts now carry the client's name in a field TelemetryDeck keeps. In 0.1.9 the name was lost. Nothing else is sent. 0.1.8 cannot update itself to this version: install it by hand or from the Pak Store.",
         "v0.1.2": "No change to the app: the version number follows the other Wakapod clients.",
         "v0.1.3": "No change to the app: the version number follows the other Wakapod clients.",
         "v0.1.4": "Fixed playback that could stay on Buffering. Each device now gets its own key; updating keeps you signed in.",
         "v0.1.5": "Pausing, playing on and finishing an episode no longer move the position back after another Wakapod app has started playing.",
         "v0.1.6": "New look with Now Playing, Queue, Feed and Subscriptions. Play any episode, manage the queue and folders, search and subscribe. Play in background (MENU) while you play a game. L1 / R1 change tabs, left / right skip, B goes back; Sign out and Quit are in MENU.",
         "v0.1.7": "No change to the app: the version number follows the other Wakapod clients.",
-        "v0.1.8": "Wakapod now updates itself: when a new version is out, MENU shows Update; it downloads while you listen, is checked, then Restart now. A new version that does not start goes back to the one before."
+        "v0.1.8": "Wakapod now updates itself: when a new version is out, MENU shows Update; it downloads while you listen, is checked, then Restart now. A new version that does not start goes back to the one before.",
+        "v0.1.9": "Wakapod now counts sessions: when you start using it, it sends its name, its version and a random install id to TelemetryDeck. Nothing about your account, your device or what you listen to. Install this version by hand or from the Pak Store: 0.1.8 cannot update itself to it, because the key that signs updates has changed. The next ones come by themselves."
       },
       "previous_names": null,
       "scripts": {
