@@ -7834,7 +7834,7 @@
       "id": "8yuj9LOOlp",
       "storefront_name": "Wakapod",
       "name": "Wakapod",
-      "version": "v0.1.10",
+      "version": "v0.1.11",
       "type": "TOOL",
       "description": "Your Wakapod podcasts: feed, subscriptions, folders, queue and player, in sync with the other Wakapod apps. Sign in at wakapod.app/link.",
       "author": "Wakapod",
@@ -7844,6 +7844,7 @@
       "changelog": {
         "v0.1.1": "First public release: sign in with a code at wakapod.app/link, play the episode you were listening to, skip, save.",
         "v0.1.10": "Session counts now carry the client's name in a field TelemetryDeck keeps. In 0.1.9 the name was lost. Nothing else is sent. 0.1.8 cannot update itself to this version: install it by hand or from the Pak Store.",
+        "v0.1.11": "No change to the app: the version number follows the other Wakapod clients.",
         "v0.1.2": "No change to the app: the version number follows the other Wakapod clients.",
         "v0.1.3": "No change to the app: the version number follows the other Wakapod clients.",
         "v0.1.4": "Fixed playback that could stay on Buffering. Each device now gets its own key; updating keeps you signed in.",
