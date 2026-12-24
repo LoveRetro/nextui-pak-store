@@ -6439,7 +6439,7 @@
       "id": "OCLmm3zxWW",
       "storefront_name": "Playstation (Deadstation 1)",
       "name": "PS-DEADSTATION-1",
-      "version": "1.0.2",
+      "version": "1.1.1",
       "type": "EMU",
       "description": "A performance-focused PlayStation emulator with local multiplayer and recomp modules.",
       "author": "tyrannotorus",
@@ -6449,7 +6449,9 @@
       "changelog": {
         "1.0.0": "- PlayStation games at full speed\n- Local multiplayer: two Bricks over USB-C or Bluetooth\n- In-app Recomp Store: Rally Cross and Tekken 3",
         "1.0.1": "- Smoother menus",
-        "1.0.2": "- Added Per-game settings\n- Added Fast CD-ROM\n- 1024x768 by default"
+        "1.0.2": "- Added Per-game settings\n- Added Fast CD-ROM\n- 1024x768 by default",
+        "1.1.0": "- H700 support (RG40XXH, RG SP)\n- Multi-disc games (Options \u003e Console \u003e Change Disc)\n- Analog stick support\n- Lower CPU use\n- Faster Fast Forward\n- Save as default now applies to every game\n- No limit on switching cores\n- Removed the Dithering, Audio Reverb and Audio Interpolation settings",
+        "1.1.1": "- Clean up"
       },
       "previous_names": null,
       "scripts": {
@@ -6473,7 +6475,8 @@
         "screenshots/return-fire.png"
       ],
       "platforms": [
-        "tg5040"
+        "tg5040",
+        "h700"
       ],
       "categories": [
         "Emulators"
@@ -6714,7 +6717,7 @@
       "id": "JnlLfPNC5r",
       "storefront_name": "ThorTracker",
       "name": "ThorTracker",
-      "version": "v1.3.5",
+      "version": "v1.4.0",
       "type": "TOOL",
       "description": "Controller-first chiptune tracker for NextUI. Write patterns, shape instruments and export music for classic consoles and computers.",
       "author": "esko997",
