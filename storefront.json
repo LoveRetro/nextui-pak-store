@@ -6439,7 +6439,7 @@
       "id": "OCLmm3zxWW",
       "storefront_name": "Playstation (Deadstation 1)",
       "name": "PS-DEADSTATION-1",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "type": "EMU",
       "description": "A performance-focused PlayStation emulator with local multiplayer and recomp modules.",
       "author": "tyrannotorus",
@@ -6451,7 +6451,8 @@
         "1.0.1": "- Smoother menus",
         "1.0.2": "- Added Per-game settings\n- Added Fast CD-ROM\n- 1024x768 by default",
         "1.1.0": "- H700 support (RG40XXH, RG SP)\n- Multi-disc games (Options \u003e Console \u003e Change Disc)\n- Analog stick support\n- Lower CPU use\n- Faster Fast Forward\n- Save as default now applies to every game\n- No limit on switching cores\n- Removed the Dithering, Audio Reverb and Audio Interpolation settings",
-        "1.1.1": "- Clean up"
+        "1.1.1": "- Clean up",
+        "1.2.0": "- Updated to PCSX ReARMed r26+\n- Fixed a crash in Resident Evil 3"
       },
       "previous_names": null,
       "scripts": {
