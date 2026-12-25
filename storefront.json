@@ -6963,7 +6963,7 @@
       "id": "QqMGqha64B",
       "storefront_name": "Kino – Video Player for SD Card and Jellyfin",
       "name": "Kino",
-      "version": "v1.3.1",
+      "version": "v1.3.2",
       "type": "TOOL",
       "description": "Video player for the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700): films and series from the SD card (it starts in Videos) or a Jellyfin server at home, with hardware decoding for H.264 and HEVC, resume, subtitles, picture filters and a cover grid. Drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
       "author": "evolver79",
@@ -6979,7 +6979,8 @@
         "v1.1.0": "Runs on the TrimUI Smart Pro too, laid out for its wide screen, and 16:9 films fill it. Paused subtitles move above the controls at once. The Lights setting is gone: Kino leaves the LEDs to NextUI. Jellyfin films log the Wi-Fi (node, channel, signal, resends) for reports. Tested on the Brick and the Smart Pro.",
         "v1.2.0": "Kino moves the Dot way: lists and the cover grid slide, the next and previous rows peek out fading, and long titles scroll when focused. The controls are a band that slides up from the bottom edge. Starting, buffering and reconnecting show as a card in the middle, and filter, aspect and sort changes as a notice. ▲ while playing opens a picker for the sound track and subtitles. Menus run at 60 frames a second. On the Smart Pro the picture on the info card fills its width.",
         "v1.3.0": "Runs on Anbernic H700 handhelds too (RG35XX, RG40XX, RG34XX and RG CubeXX), laid out for 640×480, 720×480 and 720×720 screens. One binary serves both tg5040 and h700, with SDL2_ttf built in and Wi-Fi read directly from Linux. Retro CRT scanlines match the panel's physical resolution (no moiré on 480p), and scaled UI and covers use linear filtering. Tested on the TrimUI Brick and the Anbernic RG35XX H.",
-        "v1.3.1": "Jellyfin when it can't be found: if no server answers on the network, Kino asks for its address instead (▲▼ change a digit, ◀▶ move) and remembers it once you're logged in. X on the Jellyfin row adds or changes the server any time. A name or an https:// address can go in Kino/jellyfin.txt (server=…). Kino tries the saved server before searching, and the search reaches more networks."
+        "v1.3.1": "Jellyfin when it can't be found: if no server answers on the network, Kino asks for its address instead (▲▼ change a digit, ◀▶ move) and remembers it once you're logged in. X on the Jellyfin row adds or changes the server any time. A name or an https:// address can go in Kino/jellyfin.txt (server=…). Kino tries the saved server before searching, and the search reaches more networks.",
+        "v1.3.2": "Two fixes for Jellyfin. X at the credits now stops the episode before Up next; it used to play on behind it. And when the server doesn't answer as a film starts, Kino no longer lists the last film's subtitles and sound tracks. Both found and fixed by Rhevin."
       },
       "previous_names": null,
       "scripts": {
