@@ -6965,9 +6965,9 @@
       "id": "QqMGqha64B",
       "storefront_name": "Kino – Video Player for SD Card and Jellyfin",
       "name": "Kino",
-      "version": "v1.4.0",
+      "version": "v1.5.0",
       "type": "TOOL",
-      "description": "Video player for the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700): films and series from the SD card (it starts in Videos) or a Jellyfin server at home, with hardware decoding for H.264 and HEVC, resume, subtitles, picture filters and a cover grid. Drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
+      "description": "Video player for the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700): films and series from the SD card (it starts in Videos) or a Jellyfin server at home, with hardware decoding for H.264 and HEVC on the TrimUIs, resume, subtitles, picture filters and a cover grid. Drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
       "author": "evolver79",
       "repo_url": "https://github.com/evolver79/nextui-kino-pak",
       "previous_repo_urls": null,
@@ -6983,7 +6983,8 @@
         "v1.3.0": "Runs on Anbernic H700 handhelds too (RG35XX, RG40XX, RG34XX and RG CubeXX), laid out for 640×480, 720×480 and 720×720 screens. One binary serves both tg5040 and h700, with SDL2_ttf built in and Wi-Fi read directly from Linux. Retro CRT scanlines match the panel's physical resolution (no moiré on 480p), and scaled UI and covers use linear filtering. Tested on the TrimUI Brick and the Anbernic RG35XX H.",
         "v1.3.1": "Jellyfin when it can't be found: if no server answers on the network, Kino asks for its address instead (▲▼ change a digit, ◀▶ move) and remembers it once you're logged in. X on the Jellyfin row adds or changes the server any time. A name or an https:// address can go in Kino/jellyfin.txt (server=…). Kino tries the saved server before searching, and the search reaches more networks.",
         "v1.3.2": "Two fixes for Jellyfin. X at the credits now stops the episode before Up next; it used to play on behind it. And when the server doesn't answer as a film starts, Kino no longer lists the last film's subtitles and sound tracks. Both found and fixed by Rhevin.",
-        "v1.4.0": "Plays with much less work for the handheld: the graphics chip now makes the picture's colours, and the video libraries (mpv and FFmpeg) are new. In our tests 1080p films took about 40% less processor on the TrimUI Brick, and on the Anbernic RG35XX H 1080p HEVC went from 6 to 24 frames a second. Menus and paused films rest when nothing moves. Zoom is a little sharper on small screens, and Black \u0026 white no longer has a faint green tint. Most of the work is by Rhevin. Tested on the TrimUI Brick and the Anbernic RG35XX H."
+        "v1.4.0": "Plays with much less work for the handheld: the graphics chip now makes the picture's colours, and the video libraries (mpv and FFmpeg) are new. In our tests 1080p films took about 40% less processor on the TrimUI Brick, and on the Anbernic RG35XX H 1080p HEVC went from 6 to 24 frames a second. Menus and paused films rest when nothing moves. Zoom is a little sharper on small screens, and Black \u0026 white no longer has a faint green tint. Most of the work is by Rhevin. Tested on the TrimUI Brick and the Anbernic RG35XX H.",
+        "v1.5.0": "Seven of these changes are by Rhevin: thank you!\n- Scrubbing shows a picture of where you'll land in the film.\n- While a film plays, the controls tell you what time it will be over (if the clock is set) and how much battery is left.\n- START dims the picture for watching in the dark.\n- On Anbernic, volume and brightness show as bars, and light films use less processor.\n- Styled subtitles draw about twice as fast.\n- Jellyfin lists that don't load are asked for again.\n- If the TrimUI's video chip stops mid-film, the picture comes back in seconds.\n- NextUI's brightness and colour temperature shortcuts no longer close Kino or switch the subtitles.\nTested on the TrimUI Brick and the Anbernic RG35XX H."
       },
       "previous_names": null,
       "scripts": {
@@ -7802,7 +7803,7 @@
       "id": "Moq6Aa4eNd",
       "storefront_name": "BR34KSPAM",
       "name": "BR34KSPAM",
-      "version": "v0.3.30",
+      "version": "v0.3.32",
       "type": "TOOL",
       "description": "Break slicer, sampler and 8-bit synth for TrimUI Brick Pro.",
       "author": "Cyber-Café",
