@@ -7899,6 +7899,53 @@
       "large_pak": false,
       "disabled": false,
       "experimental": false
+    },
+    {
+      "id": "5I1VwstXYM",
+      "storefront_name": "Game Look",
+      "name": "Game Look",
+      "version": "v0.4.0",
+      "type": "TOOL",
+      "description": "Shows each game's screenshot behind the NextUI game list",
+      "author": "LucasAlexandrou",
+      "repo_url": "https://github.com/LucasAlexandrou/NextUI-Game-Look-Pak",
+      "previous_repo_urls": null,
+      "release_filename": "Game.Look.pak.zip",
+      "changelog": {
+        "v0.4.0": "First public release. Game pictures behind the list, a Default or Centered position, and names that never run into the picture."
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": [
+        "docs/images/chrono-trigger-default.png",
+        "docs/images/minish-cap.png",
+        "docs/images/ristar.png",
+        "docs/images/shantae.png",
+        "docs/images/wario-land-4.png"
+      ],
+      "platforms": [
+        "h700"
+      ],
+      "categories": [
+        "Customization"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
     }
   ],
   "experimental_paks": [
