@@ -2116,7 +2116,7 @@
       "id": "wF8gP2vK6m",
       "storefront_name": "SDLReader",
       "name": "SDLReader",
-      "version": "v2.5.3",
+      "version": "v2.5.4",
       "type": "TOOL",
       "description": "Read PDF, CBZ/ZIP \u0026 CBR/RAR comic archives, EPUB, MOBI, plain text, and standalone image files with smooth navigation, zoom, rotation, and mirroring. SDLReader is a lightweight viewer for TG5040, TG5050, MY355, and H700 devices running NextUI, built on SDL2 and MuPDF.",
       "author": "Helaas",
@@ -2145,7 +2145,8 @@
         "v2.5.0": "H700 support (Anbernic RG35XX family) and a single universal binary shared by every NextUI device, plus a configurable UI menu font size for more readable menus and file browsing on high-DPI screens.",
         "v2.5.1": "Adds the Miniloong Pocket 1 (Leaf) port to the main build line. NextUI devices are unaffected — the tg5040, tg5050, my355, and h700 binary is byte-for-byte identical to v2.5.0.",
         "v2.5.2": "Corrects the Leaf (MLP1) pak version stamp, which still reported 2.4.0 in v2.5.1. No functional change on any device.",
-        "v2.5.3": "Fixes SDLReader dropping back to the NextUI menu while reading large PDF manuals, such as ScreenScraper scans. Reopening documents no longer leaks memory, and zooming and panning at high zoom no longer run the device out of memory."
+        "v2.5.3": "Fixes SDLReader dropping back to the NextUI menu while reading large PDF manuals, such as ScreenScraper scans. Reopening documents no longer leaks memory, and zooming and panning at high zoom no longer run the device out of memory.",
+        "v2.5.4": "Adds packages for Leaf 1.0 on the Miniloong Pocket 1 and the Anbernic RG DS Plus. The file browser opens on your SD cards there, and sleep and power off are left to Leaf. Nothing changes on NextUI devices. Leaf 0.14 gets no more updates."
       },
       "previous_names": null,
       "scripts": {
@@ -6227,7 +6228,7 @@
       "id": "latdyBVd4L",
       "storefront_name": "Dreamcast (Deadcast)",
       "name": "DC-DEADCAST",
-      "version": "1.3.6",
+      "version": "1.3.7",
       "type": "EMU",
       "description": "A performance-focused Dreamcast emulator with recomp modules.",
       "author": "tyrannotorus",
@@ -6251,7 +6252,8 @@
         "1.3.3": "- Fixed Shenmue faces\n- Fixed Grandia II and Skies of Arcadia battle shadows",
         "1.3.4": "- Fast Forward, up to 200%\n- SH-4 overclock, 240 MHz\n- All controls can be remapped or cleared\n- Fixed Save as default",
         "1.3.5": "- No limit on switching cores",
-        "1.3.6": "- 50/60Hz games run at their correct speeds\n- Fixed a saved Region stopping games from starting\n- Added Fast GD-Rom option"
+        "1.3.6": "- 50/60Hz games run at their correct speeds\n- Fixed a saved Region stopping games from starting\n- Added Fast GD-Rom option",
+        "1.3.7": "- Continued performance improvements\n- Fixed flickering ground in NFL 2K2 on the Brick"
       },
       "previous_names": null,
       "scripts": {
@@ -8151,6 +8153,52 @@
       "large_pak": false,
       "disabled": false,
       "experimental": true
+    },
+    {
+      "id": "kSVam6rBnv",
+      "storefront_name": "Pocket Native",
+      "name": "Pocket Native",
+      "version": "v0.1.1",
+      "type": "TOOL",
+      "description": "Opens Pocket Native, which plays recompiled 3DS games you dumped yourself, on the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700). Pocket Native is installed separately. Unofficial: not affiliated with Pocket Native.",
+      "author": "evolver79",
+      "repo_url": "https://github.com/evolver79/nextui-pocket-native-pak",
+      "previous_repo_urls": null,
+      "release_filename": "Pocket.Native.pak.zip",
+      "changelog": {
+        "v0.1.0": "First version. Opens Pocket Native from Tools on the TrimUI Brick, Smart Pro and Anbernic H700 handhelds, to add and play your own 3DS games. Pocket Native is downloaded separately. Keeps the Brick from running out of memory, and gives the RG35XX H sound.",
+        "v0.1.1": "Says on the screen what to download when Pocket Native isn't on the SD card, instead of closing at once."
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": [
+        "docs/screens/add-games.png",
+        "docs/screens/settings.png"
+      ],
+      "platforms": [
+        "tg5040",
+        "h700"
+      ],
+      "categories": [
+        "Emulators"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
     }
   ]
 }
