@@ -644,7 +644,7 @@
       "id": "nX9mF5qB2v",
       "storefront_name": "Syncthing",
       "name": "Syncthing",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "type": "TOOL",
       "description": "Manages Syncthing",
       "author": "josegonzalez",
@@ -6289,7 +6289,7 @@
       "id": "lmwlIooQTW",
       "storefront_name": "ChooChooTracker",
       "name": "ChooChooTracker",
-      "version": "v1.0.28-beta",
+      "version": "v1.0.29-beta",
       "type": "TOOL",
       "description": "A portable music tracker combining classic sound chips, modern synth engines and samples.",
       "author": "ChooChooTracker contributors",
@@ -6304,7 +6304,8 @@
         "v1.0.25-alpha": "Add Launchpad Mini MK3 navigation, Link Audio with receive and stereo compensation, MIDI CC recording, curved modulation transitions, NTH loop conditions and bounded undo/redo. Improve track-banked allocation, retained picker destinations, AY Trance Gates and handheld behavior; fix Layer/Tilt clicks and cursor visibility.",
         "v1.0.26-alpha": "Add spatial insert effects with track sidechain ducking, browser WAV audition and an experimental SNDStation package. Improve NextUI H700 support, USB audio capture, multiple gamepads, tap tempo and Simplified Song creation; fix Classic pattern allocation and controller navigation.",
         "v1.0.27-beta": "Add native CLAP instruments, effects and presets, Fatclipper, Transient and Amp inserts, and experimental PS4 and Haiku/RenkuOS ports. Improve MIDI note length and legato, Classic chain navigation and insert controls.",
-        "v1.0.28-beta": "Add compact multitrack phrase editing, a vertical mixer with stereo meters, dynamics gain-reduction displays and clearer nonlinear dB graduations. Remember mixer layout and phrase zoom."
+        "v1.0.28-beta": "Add compact multitrack phrase editing, a vertical mixer with stereo meters, dynamics gain-reduction displays and clearer nonlinear dB graduations. Remember mixer layout and phrase zoom.",
+        "v1.0.29-beta": "Add EMX and Bluetribe synths, noise-based Bogie Hat2 and experimental dual-screen support. Improve compact editing, track navigation and meters; expand WAV import, add per-instrument AMP gain and fix pattern cloning."
       },
       "previous_names": null,
       "scripts": {
@@ -6965,7 +6966,7 @@
       "id": "QqMGqha64B",
       "storefront_name": "Kino – Video Player for SD Card and Jellyfin",
       "name": "Kino",
-      "version": "v1.5.0",
+      "version": "v1.6.0",
       "type": "TOOL",
       "description": "Video player for the TrimUI Brick, Smart Pro (tg5040) and Anbernic RGxx H700 handhelds (h700): films and series from the SD card (it starts in Videos) or a Jellyfin server at home, with hardware decoding for H.264 and HEVC on the TrimUIs, resume, subtitles, picture filters and a cover grid. Drawn in Dot, the shared look of Kino, Musicdisk and Tuner.",
       "author": "evolver79",
@@ -6984,7 +6985,8 @@
         "v1.3.1": "Jellyfin when it can't be found: if no server answers on the network, Kino asks for its address instead (▲▼ change a digit, ◀▶ move) and remembers it once you're logged in. X on the Jellyfin row adds or changes the server any time. A name or an https:// address can go in Kino/jellyfin.txt (server=…). Kino tries the saved server before searching, and the search reaches more networks.",
         "v1.3.2": "Two fixes for Jellyfin. X at the credits now stops the episode before Up next; it used to play on behind it. And when the server doesn't answer as a film starts, Kino no longer lists the last film's subtitles and sound tracks. Both found and fixed by Rhevin.",
         "v1.4.0": "Plays with much less work for the handheld: the graphics chip now makes the picture's colours, and the video libraries (mpv and FFmpeg) are new. In our tests 1080p films took about 40% less processor on the TrimUI Brick, and on the Anbernic RG35XX H 1080p HEVC went from 6 to 24 frames a second. Menus and paused films rest when nothing moves. Zoom is a little sharper on small screens, and Black \u0026 white no longer has a faint green tint. Most of the work is by Rhevin. Tested on the TrimUI Brick and the Anbernic RG35XX H.",
-        "v1.5.0": "Seven of these changes are by Rhevin: thank you!\n- Scrubbing shows a picture of where you'll land in the film.\n- While a film plays, the controls tell you what time it will be over (if the clock is set) and how much battery is left.\n- START dims the picture for watching in the dark.\n- On Anbernic, volume and brightness show as bars, and light films use less processor.\n- Styled subtitles draw about twice as fast.\n- Jellyfin lists that don't load are asked for again.\n- If the TrimUI's video chip stops mid-film, the picture comes back in seconds.\n- NextUI's brightness and colour temperature shortcuts no longer close Kino or switch the subtitles.\nTested on the TrimUI Brick and the Anbernic RG35XX H."
+        "v1.5.0": "Seven of these changes are by Rhevin: thank you!\n- Scrubbing shows a picture of where you'll land in the film.\n- While a film plays, the controls tell you what time it will be over (if the clock is set) and how much battery is left.\n- START dims the picture for watching in the dark.\n- On Anbernic, volume and brightness show as bars, and light films use less processor.\n- Styled subtitles draw about twice as fast.\n- Jellyfin lists that don't load are asked for again.\n- If the TrimUI's video chip stops mid-film, the picture comes back in seconds.\n- NextUI's brightness and colour temperature shortcuts no longer close Kino or switch the subtitles.\nTested on the TrimUI Brick and the Anbernic RG35XX H.",
+        "v1.6.0": "New: download films and episodes from Jellyfin and watch them without Wi-Fi.\n- R2 on a film or episode in Jellyfin saves it to the SD card, with its cover and subtitles.\n- Choose Original, the file as it is, or Small, which the server converts to at most 720p and under 1 GB an hour.\n- Videos/Downloads shows what's coming in, with time left and speed. Downloads run while Kino is open, wait while you stream from Jellyfin, and carry on where they stopped.\n- How far you've watched is sent to Jellyfin when you're back on Wi-Fi.\n- Recently played: your last films and episodes from the SD card, in a list under Jellyfin (by Rhevin).\n- Folders of episodes named \"Show - 02\", as anime often is, now show as a list, and Up next works for them (by Rhevin).\n- Films on the SD card are read in bursts, so the card can rest in between (by Rhevin).\n- Options can show hidden files (by Rhevin).\n- Fixed: a film from the SD card could end with \"Couldn't play this file\" instead of being marked as seen."
       },
       "previous_names": null,
       "scripts": {
