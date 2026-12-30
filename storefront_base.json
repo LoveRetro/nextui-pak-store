@@ -1390,6 +1390,14 @@
       "categories": [
         "Media"
       ]
+    },
+    {
+      "id": "5I1VwstXYM",
+      "storefront_name": "Game Look",
+      "repo_url": "https://github.com/LucasAlexandrou/NextUI-Game-Look-Pak",
+      "categories": [
+        "Customization"
+      ]
     }
   ],
   "experimental_paks": [
