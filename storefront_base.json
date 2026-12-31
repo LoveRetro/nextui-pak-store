@@ -1448,6 +1448,14 @@
       "categories": [
         "Emulators"
       ]
+    },
+    {
+      "id": "u7GSQbOmLu",
+      "storefront_name": "Helitone",
+      "repo_url": "https://github.com/hydra07/helitone",
+      "categories": [
+        "Media"
+      ]
     }
   ]
 }
