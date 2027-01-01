@@ -6228,7 +6228,7 @@
       "id": "latdyBVd4L",
       "storefront_name": "Dreamcast (Deadcast)",
       "name": "DC-DEADCAST",
-      "version": "1.3.7",
+      "version": "1.4.0",
       "type": "EMU",
       "description": "A performance-focused Dreamcast emulator with recomp modules.",
       "author": "tyrannotorus",
@@ -6253,7 +6253,8 @@
         "1.3.4": "- Fast Forward, up to 200%\n- SH-4 overclock, 240 MHz\n- All controls can be remapped or cleared\n- Fixed Save as default",
         "1.3.5": "- No limit on switching cores",
         "1.3.6": "- 50/60Hz games run at their correct speeds\n- Fixed a saved Region stopping games from starting\n- Added Fast GD-Rom option",
-        "1.3.7": "- Continued performance improvements\n- Fixed flickering ground in NFL 2K2 on the Brick"
+        "1.3.7": "- Continued performance improvements\n- Fixed flickering ground in NFL 2K2 on the Brick",
+        "1.4.0": "- Performance Improvements\n- Mali driver to 0.8.1 for H700 devices"
       },
       "previous_names": null,
       "scripts": {
