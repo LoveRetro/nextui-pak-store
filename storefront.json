@@ -7909,7 +7909,7 @@
       "id": "5I1VwstXYM",
       "storefront_name": "Game Look",
       "name": "Game Look",
-      "version": "v0.4.0",
+      "version": "v0.5.0",
       "type": "TOOL",
       "description": "Shows each game's screenshot behind the NextUI game list",
       "author": "LucasAlexandrou",
@@ -7917,7 +7917,8 @@
       "previous_repo_urls": null,
       "release_filename": "Game.Look.pak.zip",
       "changelog": {
-        "v0.4.0": "First public release. Game pictures behind the list, a Default or Centered position, and names that never run into the picture."
+        "v0.4.0": "First public release. Game pictures behind the list, a Default or Centered position, and names that never run into the picture.",
+        "v0.5.0": "New in Tools \u003e Game Look: fade strength, picture brightness, and a live preview on your own games."
       },
       "previous_names": null,
       "scripts": {
@@ -7937,6 +7938,7 @@
       "update_ignore": null,
       "screenshots": [
         "docs/images/chrono-trigger-default.png",
+        "docs/images/settings.png",
         "docs/images/minish-cap.png",
         "docs/images/ristar.png",
         "docs/images/shantae.png",
