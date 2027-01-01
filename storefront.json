@@ -7767,9 +7767,9 @@
       "id": "0nq92oNglq",
       "storefront_name": "Pocket Terrain II",
       "name": "Pocket Terrain II",
-      "version": "v2.6.2",
+      "version": "v2.7.0",
       "type": "TOOL",
-      "description": "Build and animate a 3D scene in 32 worlds. Save your scenes, bookmark camera views and export clean PNGs on TrimUI Brick Pro.",
+      "description": "Make 3D scenes with independent terrain, 108 finishes, water and fog. Animate props, lights and cameras, save scenes and export PNGs.",
       "author": "Cyber-Café",
       "repo_url": "https://github.com/cybrcafe/pocket-terrain-ii",
       "previous_repo_urls": null,
@@ -7778,7 +7778,8 @@
         "v2.4.9": "First Pak Store package, using the Pocket Terrain II 2.49 TrimUI Brick Pro / NextUI build.",
         "v2.5.0": "Brick Pro beta. 32 worlds, 120 starting views, editable foundations and planes, and Smart Randomize. ARM64 launcher tested in emulation. Physical hardware testing pending. Back up your current Pak and keep .userdata intact.",
         "v2.6.0": "Full scene saves with thumbnail gallery and recovery, PNG export, object Outliner, favorites, camera bookmarks, lighting controls and new animation tools. Tested on Brick Pro. Back up your data and keep .userdata intact.",
-        "v2.6.2": "Three background layers, new Liminal Space interiors, updated worlds and five refined models. Save comparisons, gallery shortcuts and safer key editing. Back up .userdata before updating. PTSC 3 scenes require 2.6.2 or later."
+        "v2.6.2": "Three background layers, new Liminal Space interiors, updated worlds and five refined models. Save comparisons, gallery shortcuts and safer key editing. Back up .userdata before updating. PTSC 3 scenes require 2.6.2 or later.",
+        "v2.7.0": "Start with an empty sky. Add multiple terrains, place up to 32 props, shape motion paths and animate the Free Camera. Back up .userdata and save edits in a new slot. New features require 2.7.0. Tested in ARM64 emulation, physical Brick verification pending."
       },
       "previous_names": null,
       "scripts": {
