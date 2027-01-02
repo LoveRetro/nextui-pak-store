@@ -7954,6 +7954,47 @@
       "large_pak": false,
       "disabled": false,
       "experimental": false
+    },
+    {
+      "id": "uPODQVwBix",
+      "storefront_name": "Brinki",
+      "name": "Brinki",
+      "version": "v0.37.0",
+      "type": "TOOL",
+      "description": "Anki flashcards with an optional game gate: do some cards before (and during) play. Tested on the TrimUI Brick Pro only; made for the Brick too, untested on the Smart Pro. Needs your own Anki sync server; AnkiWeb accounts can't be used.",
+      "author": "brinkidev",
+      "repo_url": "https://github.com/brinkidev/brinki",
+      "previous_repo_urls": null,
+      "release_filename": "Brinki.pak.zip",
+      "changelog": {
+        "v0.37.0": "First public version."
+      },
+      "previous_names": null,
+      "scripts": {
+        "post_install": {
+          "path": "",
+          "args": null
+        },
+        "post_update": {
+          "path": "",
+          "args": null
+        },
+        "post_uninstall": {
+          "path": "",
+          "args": null
+        }
+      },
+      "update_ignore": null,
+      "screenshots": null,
+      "platforms": [
+        "tg5040"
+      ],
+      "categories": [
+        "Miscellaneous Tools"
+      ],
+      "large_pak": false,
+      "disabled": false,
+      "experimental": false
     }
   ],
   "experimental_paks": [
